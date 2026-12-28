@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ExamDak — Har Exam Ki Sahi Jankari | Govt Jobs, Results &amp; Admit Cards</title>
+    <meta
+      name="description"
+      content="ExamDak: Verified Indian government job alerts, admit cards, results, answer keys, and exam updates with direct official .gov.in / .nic.in links."
+    />
+    <meta property="og:title" content="ExamDak — Har Exam Ki Sahi Jankari" />
+    <meta
+      property="og:description"
+      content="167+ verified live alerts across Latest Jobs, Admit Cards, Results, Answer Keys & Exam Updates with direct official portal links."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="assets/examdak_logo.png" />
+    <meta name="theme-color" content="#061428" />
+    <link rel="icon" type="image/png" href="assets/examdak_logo.png" />
+    <link rel="apple-touch-icon" href="assets/examdak_logo.png" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to alerts</a>
+
+    <!-- HEADER -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand" id="brand-home" aria-label="ExamDak Home">
+          <img
+            src="assets/examdak_logo.png"
+            alt="ExamDak logo"
+            class="brand-logo"
+            width="56"
+            height="56"
+          />
+          <div class="brand-text">
+            <div class="brand-title-row">
+              <h1 class="brand-name">Exam<span>Dak</span></h1>
+              <span class="live-badge" id="live-badge" aria-live="polite">
+                <span class="live-dot" aria-hidden="true"></span>
+                <span id="live-badge-text">167+ Verified Alerts</span>
+              </span>
+            </div>
+            <p class="brand-tagline">Har Exam Ki Sahi Jankari</p>
+          </div>
+        </a>
+
+        <div class="header-actions">
+          <a
+            href="https://t.me/ExamDak"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-telegram"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+            </svg>
+            <span>Join Telegram</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- URGENT TICKER BAR -->
+    <div class="ticker-bar" aria-label="Urgent and latest updates">
+      <div class="container ticker-inner">
+        <span class="ticker-label">LIVE</span>
+        <div class="ticker-track-wrap">
+          <div class="ticker-track" id="ticker-track">
+            <span class="ticker-placeholder">Loading verified alerts…</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- STICKY SEARCH & CATEGORY FILTER BAR -->
+    <nav class="filter-bar" aria-label="Search and filter alerts">
+      <div class="container filter-inner">
+        <div class="search-wrap">
+          <svg
+            class="search-icon"
+            width="18"
+            height="18"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input
+            type="search"
+            id="search-input"
+            class="search-input"
+            placeholder="Search exams, orgs, posts, dates, tags (e.g. SSC, RRB, UP Police, Result)…"
+            autocomplete="off"
+            aria-label="Search alerts"
+          />
+          <button
+            type="button"
+            id="search-clear"
+            class="search-clear"
+            aria-label="Clear search"
+            hidden
+          >
+            &times;
+          </button>
+        </div>
+
+        <div class="filter-pills" id="filter-pills" role="tablist" aria-label="Categories">
+          <button type="button" class="pill active" data-category="all" role="tab" aria-selected="true">
+            All <span class="pill-count" data-count="all">—</span>
+          </button>
+          <button type="button" class="pill" data-category="job-form" role="tab" aria-selected="false">
+            Latest Jobs <span class="pill-count" data-count="job-form">—</span>
+          </button>
+          <button type="button" class="pill" data-category="result" role="tab" aria-selected="false">
+            Results <span class="pill-count" data-count="result">—</span>
+          </button>
+          <button type="button" class="pill" data-category="admit-card" role="tab" aria-selected="false">
+            Admit Cards <span class="pill-count" data-count="admit-card">—</span>
+          </button>
+          <button type="button" class="pill" data-category="answer-key" role="tab" aria-selected="false">
+            Answer Keys <span class="pill-count" data-count="answer-key">—</span>
+          </button>
+          <button type="button" class="pill" data-category="exam-update" role="tab" aria-selected="false">
+            Exam Updates <span class="pill-count" data-count="exam-update">—</span>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <main id="main-content" class="main-content">
+      <div class="container">
+        <!-- STATS STRIP -->
+        <section class="stats-strip" id="stats-strip" aria-label="Category summary counts">
+          <button type="button" class="stat-card stat-jobs" data-jump="job-form">
+            <span class="stat-value" id="stat-job-form">—</span>
+            <span class="stat-label">Latest Jobs</span>
+          </button>
+          <button type="button" class="stat-card stat-admit" data-jump="admit-card">
+            <span class="stat-value" id="stat-admit-card">—</span>
+            <span class="stat-label">Admit Cards</span>
+          </button>
+          <button type="button" class="stat-card stat-result" data-jump="result">
+            <span class="stat-value" id="stat-result">—</span>
+            <span class="stat-label">Results</span>
+          </button>
+          <button type="button" class="stat-card stat-answer" data-jump="answer-key">
+            <span class="stat-value" id="stat-answer-key">—</span>
+            <span class="stat-label">Answer Keys</span>
+          </button>
+          <button type="button" class="stat-card stat-update" data-jump="exam-update">
+            <span class="stat-value" id="stat-exam-update">—</span>
+            <span class="stat-label">Exam Updates</span>
+          </button>
+        </section>
+
+        <!-- ACTIVE FILTER / SEARCH INFO -->
+        <div class="results-meta" id="results-meta" hidden>
+          <p id="results-meta-text"></p>
+          <button type="button" id="reset-filters" class="btn-reset">Reset filters</button>
+        </div>
+
+        <!-- ALERTS BOARD CONTAINER -->
+        <div id="alerts-root" class="alerts-root">
+          <div class="loading-state" role="status">
+            <div class="spinner" aria-hidden="true"></div>
+            <p>Loading verified ExamDak alerts…</p>
+          </div>
+        </div>
+
+        <!-- NO-JS FALLBACK -->
+        <noscript>
+          <div class="error-state">
+            <h2>JavaScript required</h2>
+            <p>
+              Please enable JavaScript to browse and search ExamDak alerts, or visit our Telegram
+              channel directly at
+              <a href="https://t.me/ExamDak" target="_blank" rel="noopener noreferrer">t.me/ExamDak</a>.
+            </p>
+          </div>
+        </noscript>
+      </div>
+    </main>
+
+    <!-- DETAIL MODAL -->
+    <div
+      id="alert-modal"
+      class="modal-backdrop"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+      hidden
+    >
+      <div class="modal-dialog" role="document">
+        <div class="modal-header">
+          <div class="modal-badges" id="modal-badges"></div>
+          <button
+            type="button"
+            class="modal-close"
+            id="modal-close"
+            aria-label="Close alert details"
+          >
+            &times;
+          </button>
+        </div>
+
+        <div class="modal-body">
+          <h2 id="modal-title" class="modal-title"></h2>
+          <p id="modal-subtitle" class="modal-subtitle"></p>
+
+          <div class="table-wrap">
+            <table class="detail-table" id="modal-table">
+              <tbody id="modal-table-body"></tbody>
+            </table>
+          </div>
+
+          <div id="modal-official-box" class="official-box"></div>
+
+          <div class="modal-actions" id="modal-actions"></div>
+
+          <div id="modal-tags" class="modal-tags"></div>
+
+          <section id="modal-related" class="modal-related" hidden>
+            <h3 class="related-heading">More in this Category</h3>
+            <ul id="modal-related-list" class="related-list"></ul>
+          </section>
+        </div>
+      </div>
+    </div>
+
+    <!-- TOAST -->
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <img
+            src="assets/examdak_logo.png"
+            alt="ExamDak logo"
+            class="footer-logo"
+            width="44"
+            height="44"
+          />
+          <div>
+            <p class="footer-name">Exam<span>Dak</span></p>
+            <p class="footer-tagline">Har Exam Ki Sahi Jankari</p>
+          </div>
+        </div>
+
+        <div class="footer-links" aria-label="Official ExamDak social channels">
+          <a
+            href="https://t.me/ExamDak"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="footer-social footer-tg"
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+            </svg>
+            Telegram
+          </a>
+          <a
+            href="https://www.instagram.com/adi_gargreel"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="footer-social footer-ig"
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/>
+            </svg>
+            Instagram
+          </a>
+          <a
+            href="https://youtube.com/@adityakumarchoudhary1"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="footer-social footer-yt"
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+            </svg>
+            YouTube
+          </a>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p class="disclaimer">
+          ExamDak is an independent information alert portal, not affiliated with any government
+          agency. Always verify final dates and eligibility on official .gov.in / .nic.in portals.
+        </p>
+        <p class="footer-meta" id="footer-meta">
+          &copy; <span id="footer-year">2026</span> ExamDak &middot; Direct Official Links Only
+        </p>
+      </div>
+    </footer>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,24 @@
+# Secrets & local environment
+.env
+.env.*
+*.env
+*.session
+*.pem
+*.key
+credentials*.json
+state.json
+publish_state.json
+
+# Logs & temp
+*.log
+npm-debug.log*
+pnpm-debug.log*
+.DS_Store
+Thumbs.db
+scratch/
+tmp/
+
+# Dependencies & build artifacts
+node_modules/
+.cache/
+dist/
