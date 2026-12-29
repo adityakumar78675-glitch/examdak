@@ -1,5 +1,403 @@
 [
   {
+    "id": "pm-vidyalaxmi-education-loan-scheme-2026",
+    "tgMessageId": 183,
+    "publishedAt": "2026-12-29T03:03:46.283Z",
+    "category": "Exam Updates",
+    "categorySlug": "exam-update",
+    "status": "Applications Open",
+    "title": "PM-Vidyalaxmi Education Loan Scheme 2026",
+    "organization": "Ministry of Education, Govt. of India",
+    "vacancies": "",
+    "eligibility": "Indian students admitted on merit to designated Quality Higher Educational Institutions (QHEIs)",
+    "posts": "",
+    "dates": [],
+    "notes": [
+      "Benefit: Collateral-free & guarantor-free loans; 75% credit guarantee up to ₹7.5 lakh; 3% interest subvention on loans up to ₹10 lakh (income ≤ ₹8 lakh/yr)",
+      "Central Sector Scheme covering tuition, hostel/mess, books & academic expenses (no upper cap on need-based loan).",
+      "Portal charges zero application fee; verify full scheme details and eligibility on myScheme."
+    ],
+    "officialUrl": "https://www.myscheme.gov.in/schemes/pmvs",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/notifications/pm-vidyalaxmi-education-loan-scheme-2026",
+    "tags": [
+      "SarkariYojana",
+      "PMVidyalaxmi",
+      "EducationLoan",
+      "ExamUpdate",
+      "ExamDak"
+    ]
+  },
+  {
+    "id": "bihar-jeevika-brlps-member-list-and-status-2026",
+    "tgMessageId": 182,
+    "publishedAt": "2026-12-29T03:03:45.347Z",
+    "category": "Exam Updates",
+    "categorySlug": "exam-update",
+    "status": "Active",
+    "title": "Bihar JEEViKA (BRLPS) Member List & Status 2026",
+    "organization": "Bihar Rural Livelihoods Promotion Society (BRLPS), Govt. of Bihar",
+    "vacancies": "",
+    "eligibility": "Rural women Self-Help Group (SHG), VO, and CLF members across Bihar",
+    "posts": "",
+    "dates": [],
+    "notes": [
+      "Benefit: District/block/panchayat-wise SHG member roster, bank linkage & Aadhaar-seeding status",
+      "Operated by BRLPS under the Rural Development Department, Government of Bihar.",
+      "Verify group member codes and Aadhaar-seeded status via the official BRLPS MIS dashboard."
+    ],
+    "officialUrl": "",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/notifications/bihar-jeevika-brlps-member-list-and-status-2026",
+    "tags": [
+      "SarkariYojana",
+      "BiharJEEViKA",
+      "BRLPS",
+      "Bihar",
+      "ExamUpdate",
+      "ExamDak"
+    ]
+  },
+  {
+    "id": "pm-awas-yojana-gramin-pmay-g-1st-installment-status-2026",
+    "tgMessageId": 181,
+    "publishedAt": "2026-12-29T03:03:44.239Z",
+    "category": "Exam Updates",
+    "categorySlug": "exam-update",
+    "status": "Active",
+    "title": "PM Awas Yojana Gramin (PMAY-G) 1st Installment Status 2026",
+    "organization": "Ministry of Rural Development, Govt. of India",
+    "vacancies": "",
+    "eligibility": "Registered rural PMAY-G beneficiaries listed on AwaasSoft with verified Aadhaar-seeded bank accounts",
+    "posts": "",
+    "dates": [],
+    "notes": [
+      "Benefit: DBT housing grant installments with online FTO tracking",
+      "Check sanction and 1st installment FTO status under Stakeholders → IAY/PMAYG Beneficiary using Registration Number.",
+      "Official PMAY-G toll-free helpline: 1800-11-6446."
+    ],
+    "officialUrl": "https://pmayg.dord.gov.in/",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/notifications/pm-awas-yojana-gramin-pmay-g-1st-installment-status-2026",
+    "tags": [
+      "SarkariYojana",
+      "PMAYG",
+      "PMAwasYojana",
+      "ExamUpdate",
+      "ExamDak"
+    ]
+  },
+  {
+    "id": "bihar-labour-card-vastra-sahayata-yojana-2026",
+    "tgMessageId": 180,
+    "publishedAt": "2026-12-29T03:03:43.146Z",
+    "category": "Exam Updates",
+    "categorySlug": "exam-update",
+    "status": "Active",
+    "title": "Bihar Labour Card Vastra Sahayata Yojana 2026",
+    "organization": "Bihar Building & Other Construction Workers Welfare Board (BOCW)",
+    "vacancies": "",
+    "eligibility": "Registered Bihar construction workers with an active Labour Card & Aadhaar-seeded bank account",
+    "posts": "",
+    "dates": [],
+    "notes": [
+      "Benefit: ₹5,000 annual clothing assistance paid via Direct Benefit Transfer (DBT)",
+      "Workers can check card validity and scheme payment status through BOCW Worker Login.",
+      "Ensure bank account is NPCI Aadhaar-seeded to avoid DBT delays."
+    ],
+    "officialUrl": "https://bocwboard.bihar.gov.in/",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/notifications/bihar-labour-card-vastra-sahayata-yojana-2026",
+    "tags": [
+      "SarkariYojana",
+      "BiharLabourCard",
+      "BOCW",
+      "Bihar",
+      "ExamUpdate",
+      "ExamDak"
+    ]
+  },
+  {
+    "id": "bihar-census-janganana-2027-self-enumeration-schedule",
+    "tgMessageId": 179,
+    "publishedAt": "2026-12-29T03:03:42.122Z",
+    "category": "Exam Updates",
+    "categorySlug": "exam-update",
+    "status": "Upcoming",
+    "title": "Bihar Census (Janganana) 2027 Self-Enumeration Schedule",
+    "organization": "Office of the Registrar General & Census Commissioner, India",
+    "vacancies": "",
+    "eligibility": "All households and residents in Bihar (Census 2027 Phase II: Population Enumeration)",
+    "posts": "",
+    "dates": [
+      {
+        "label": "Self-Enumeration Window",
+        "value": "10 January – 24 January 2027"
+      },
+      {
+        "label": "Field Survey",
+        "value": "25 January – 28 February 2027"
+      },
+      {
+        "label": "Revisional Round",
+        "value": "1 March – 5 March 2027"
+      },
+      {
+        "label": "Reference Date",
+        "value": "1 March 2027 (00:00 hrs)"
+      }
+    ],
+    "notes": [
+      "Benefit: Self-enumeration online generates an SE ID to share with the visiting enumerator",
+      "No physical identity documents (Aadhaar/PAN/Voter ID) or OTP sharing is required for enumeration.",
+      "Complete online self-enumeration during the notified window via the official Census portal."
+    ],
+    "officialUrl": "https://se.census.gov.in/",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/notifications/bihar-census-janganana-2027-self-enumeration-schedule",
+    "tags": [
+      "SarkariYojana",
+      "Census2027",
+      "Bihar",
+      "ExamUpdate",
+      "ExamDak"
+    ]
+  },
+  {
+    "id": "dr-rajendra-prasad-scholarship-program-2026-27",
+    "tgMessageId": 178,
+    "publishedAt": "2026-12-29T03:03:41.178Z",
+    "category": "Exam Updates",
+    "categorySlug": "exam-update",
+    "status": "Closing Soon",
+    "title": "Dr. Rajendra Prasad Scholarship Program 2026-27",
+    "organization": "Dr. Rajendra Prasad Scholarship Program",
+    "vacancies": "",
+    "eligibility": "Passed Class 10 (2026) or Class 12 (2025/2026) with min. 65% marks; family income up to ₹8 lakh/year",
+    "posts": "",
+    "dates": [
+      {
+        "label": "Last Date",
+        "value": "31 December 2026"
+      }
+    ],
+    "notes": [
+      "Benefit: One-time assistance up to ₹30,000 based on verified academic fee structure",
+      "Open to students pursuing further studies across streams; covers tuition, books, and academic expenses.",
+      "Preference for government school students, PwD applicants, and aspirational districts."
+    ],
+    "officialUrl": "",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/notifications/dr-rajendra-prasad-scholarship-program-2026-27",
+    "tags": [
+      "Scholarship",
+      "DrRajendraPrasadScholarship",
+      "ExamUpdate",
+      "ExamDak"
+    ]
+  },
+  {
+    "id": "tata-capital-pankh-scholarship-2026-27",
+    "tgMessageId": 177,
+    "publishedAt": "2026-12-29T03:03:40.232Z",
+    "category": "Exam Updates",
+    "categorySlug": "exam-update",
+    "status": "Closing Soon",
+    "title": "Tata Capital Pankh Scholarship 2026-27",
+    "organization": "Tata Capital Limited",
+    "vacancies": "",
+    "eligibility": "Indian students in Class 11-12, UG, Diploma or ITI with min. 60% marks; family income up to ₹4 lakh/year",
+    "posts": "",
+    "dates": [
+      {
+        "label": "Last Date",
+        "value": "31 December 2026 (Extended)"
+      }
+    ],
+    "notes": [
+      "Benefit: Up to ₹15,000 (Class 11-12) and up to ₹18,000 (UG/Diploma/ITI)",
+      "Fee-reimbursement scholarship hosted via Tata Capital's official CSR application partner portal.",
+      "Preference given to girl students, PwD, SC/ST, single-parent, and orphaned applicants."
+    ],
+    "officialUrl": "",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/notifications/tata-capital-pankh-scholarship-2026-27",
+    "tags": [
+      "Scholarship",
+      "TataCapitalPankh",
+      "ExamUpdate",
+      "ExamDak"
+    ]
+  },
+  {
+    "id": "azim-premji-scholarship-2026-27-round-2",
+    "tgMessageId": 176,
+    "publishedAt": "2026-12-29T03:03:39.275Z",
+    "category": "Exam Updates",
+    "categorySlug": "exam-update",
+    "status": "Upcoming",
+    "title": "Azim Premji Scholarship 2026-27 (Round 2)",
+    "organization": "Azim Premji Foundation",
+    "vacancies": "",
+    "eligibility": "Girl students who passed Class 10 & 12 from govt schools in 21 eligible states/UTs and joined 1st-year UG degree/diploma (2026-27)",
+    "posts": "",
+    "dates": [
+      {
+        "label": "Round 2 Start Date",
+        "value": "10 January 2027"
+      },
+      {
+        "label": "Round 2 Last Date",
+        "value": "31 January 2027"
+      }
+    ],
+    "notes": [
+      "Benefit: ₹30,000/year for the full UG course duration (2 to 5 years)",
+      "Round 1 is closed; Round 2 application window opens 10 January 2027.",
+      "Selection is not restricted by merit cut-off, caste, or family income."
+    ],
+    "officialUrl": "",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/notifications/azim-premji-scholarship-2026-27-round-2",
+    "tags": [
+      "Scholarship",
+      "AzimPremjiScholarship",
+      "GirlsEducation",
+      "ExamUpdate",
+      "ExamDak"
+    ]
+  },
+  {
+    "id": "bihar-graduation-pass-50000-scholarship-mukhyamantri-kanya-utthan-yojana",
+    "tgMessageId": 175,
+    "publishedAt": "2026-12-29T03:03:38.204Z",
+    "category": "Exam Updates",
+    "categorySlug": "exam-update",
+    "status": "Applications Open",
+    "title": "Bihar Graduation Pass 50000 Scholarship (Mukhyamantri Kanya Utthan Yojana)",
+    "organization": "Education Department, Govt. of Bihar (Medhasoft)",
+    "vacancies": "",
+    "eligibility": "Female permanent residents of Bihar who graduated from recognized Bihar universities; Aadhaar-seeded DBT bank account",
+    "posts": "",
+    "dates": [],
+    "notes": [
+      "Benefit: ₹50,000 one-time incentive via Direct Benefit Transfer (DBT)",
+      "Mukhyamantri Balika (Snatak) Protsahan Yojana status check and registration portal.",
+      "Verify university-uploaded name on Medhasoft and ensure NPCI Aadhaar seeding is active."
+    ],
+    "officialUrl": "https://medhasoft.bihar.gov.in/",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/notifications/bihar-graduation-pass-50000-scholarship-mukhyamantri-kanya-utthan-yojana",
+    "tags": [
+      "Scholarship",
+      "Bihar",
+      "KanyaUtthanYojana",
+      "Medhasoft",
+      "ExamUpdate",
+      "ExamDak"
+    ]
+  },
+  {
+    "id": "bihar-board-nsp-css-cut-off-list-2026",
+    "tgMessageId": 174,
+    "publishedAt": "2026-12-29T03:03:37.143Z",
+    "category": "Exam Updates",
+    "categorySlug": "exam-update",
+    "status": "Released",
+    "title": "Bihar Board NSP CSS Cut Off List 2026",
+    "organization": "Bihar School Examination Board (BSEB)",
+    "vacancies": "",
+    "eligibility": "BSEB Class 12 (Inter) 2026 passed students (Science, Arts & Commerce) checking Top 20 Percentile",
+    "posts": "",
+    "dates": [
+      {
+        "label": "CSS Application Last Date",
+        "value": "31 December 2026"
+      }
+    ],
+    "notes": [
+      "Benefit: Reference cut-off list to apply for PM-USP CSS (₹12,000–₹20,000/year)",
+      "General stream top 20-percentile benchmark cited around 339/500 (67.8%); check official list by Roll Code & Roll Number.",
+      "Eligible students can apply online through the National Scholarship Portal (NSP)."
+    ],
+    "officialUrl": "https://scholarships.gov.in/",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/notifications/bihar-board-nsp-css-cut-off-list-2026",
+    "tags": [
+      "Scholarship",
+      "BSEB",
+      "NSP",
+      "Bihar",
+      "ExamUpdate",
+      "ExamDak"
+    ]
+  },
+  {
+    "id": "national-scholarship-portal-nsp-2026-27",
+    "tgMessageId": 173,
+    "publishedAt": "2026-12-29T03:03:35.775Z",
+    "category": "Exam Updates",
+    "categorySlug": "exam-update",
+    "status": "Closing Soon",
+    "title": "National Scholarship Portal (NSP) 2026-27",
+    "organization": "Government of India (NSP)",
+    "vacancies": "",
+    "eligibility": "Pre-Matric, Post-Matric & merit-based schemes; Aadhaar 14-digit OTR & DBT-seeded bank account required",
+    "posts": "",
+    "dates": [
+      {
+        "label": "Start Date",
+        "value": "1 June 2026"
+      },
+      {
+        "label": "Last Date",
+        "value": "31 December 2026 (major central schemes)"
+      }
+    ],
+    "notes": [
+      "Benefit: Scheme-specific central and state scholarship assistance via DBT",
+      "Unified official portal for central and state scholarships across India.",
+      "Check scheme-wise deadlines and complete institute verification on NSP."
+    ],
+    "officialUrl": "https://scholarships.gov.in/",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/notifications/national-scholarship-portal-nsp-2026-27",
+    "tags": [
+      "Scholarship",
+      "NSP",
+      "GovtScholarship",
+      "ExamUpdate",
+      "ExamDak"
+    ]
+  },
+  {
+    "id": "bihar-board-nsp-css-scholarship-2026-inter-pass",
+    "tgMessageId": 172,
+    "publishedAt": "2026-12-29T03:03:32.659Z",
+    "category": "Exam Updates",
+    "categorySlug": "exam-update",
+    "status": "Closing Soon",
+    "title": "Bihar Board NSP CSS Scholarship 2026 (Inter Pass)",
+    "organization": "Ministry of Education (NSP) / BSEB",
+    "vacancies": "",
+    "eligibility": "BSEB Class 12 (Inter) Top 20 Percentile, regular degree course, family income up to ₹4.5 lakh/year",
+    "posts": "",
+    "dates": [
+      {
+        "label": "Last Date",
+        "value": "31 December 2026"
+      },
+      {
+        "label": "Institute Verification",
+        "value": "15 January 2027"
+      }
+    ],
+    "notes": [
+      "Benefit: ₹12,000/year (Graduation) and ₹20,000/year (PG) via DBT",
+      "Central Sector Scheme (PM-USP CSS) for Bihar Board Class 12 pass students.",
+      "Requires mandatory 14-digit Aadhaar OTR and NPCI-seeded bank account on NSP."
+    ],
+    "officialUrl": "https://scholarships.gov.in/",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/notifications/bihar-board-nsp-css-scholarship-2026-inter-pass",
+    "tags": [
+      "Scholarship",
+      "NSP",
+      "BSEB",
+      "Bihar",
+      "ExamUpdate",
+      "ExamDak"
+    ]
+  },
+  {
     "id": "indian-airforce-agniveer-vayu-intake-02-2027-result",
     "tgMessageId": 171,
     "publishedAt": "2026-12-28T18:17:43.000Z",

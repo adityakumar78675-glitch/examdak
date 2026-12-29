@@ -17,7 +17,13 @@
     { slug: "exam-update", label: "Exam Updates", icon: "📌" },
   ];
 
+  const TAG_FILTERS = [
+    { slug: "tag:Scholarship", label: "Scholarships", tag: "Scholarship", icon: "🎓" },
+    { slug: "tag:SarkariYojana", label: "Sarkari Yojana", tag: "SarkariYojana", icon: "🏛️" },
+  ];
+
   const CATEGORY_MAP = new Map(CATEGORIES.map((c) => [c.slug, c]));
+  const TAG_FILTER_MAP = new Map(TAG_FILTERS.map((t) => [t.slug, t]));
 
   const state = {
     alerts: [],
@@ -169,8 +175,16 @@
     const terms = q ? q.split(/\s+/).filter(Boolean) : [];
 
     return state.alerts.filter((alert) => {
-      if (state.category !== "all" && alert.categorySlug !== state.category) {
-        return false;
+      if (state.category !== "all") {
+        const tagFilter = TAG_FILTER_MAP.get(state.category);
+        if (tagFilter) {
+          const tags = Array.isArray(alert.tags) ? alert.tags : [];
+          if (!tags.some((t) => String(t).toLowerCase() === tagFilter.tag.toLowerCase())) {
+            return false;
+          }
+        } else if (alert.categorySlug !== state.category) {
+          return false;
+        }
       }
       if (terms.length === 0) return true;
       return terms.every((term) => alert._search.includes(term));
@@ -180,8 +194,15 @@
   function updateCounts() {
     const counts = { all: state.alerts.length };
     for (const cat of CATEGORIES) counts[cat.slug] = 0;
+    for (const tf of TAG_FILTERS) counts[tf.slug] = 0;
     for (const a of state.alerts) {
       counts[a.categorySlug] = (counts[a.categorySlug] || 0) + 1;
+      const tags = Array.isArray(a.tags) ? a.tags : [];
+      for (const tf of TAG_FILTERS) {
+        if (tags.some((t) => String(t).toLowerCase() === tf.tag.toLowerCase())) {
+          counts[tf.slug] = (counts[tf.slug] || 0) + 1;
+        }
+      }
     }
 
     if (els.liveBadgeText) {
@@ -351,7 +372,7 @@
     if (isFiltering) {
       const parts = [`Showing <strong>${filtered.length}</strong> of ${state.alerts.length} alerts`];
       if (state.category !== "all") {
-        const cat = CATEGORY_MAP.get(state.category);
+        const cat = CATEGORY_MAP.get(state.category) || TAG_FILTER_MAP.get(state.category);
         if (cat) parts.push(`in <strong>${escapeHtml(cat.label)}</strong>`);
       }
       if (state.query.trim()) {
