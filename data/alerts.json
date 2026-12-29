@@ -1,5 +1,384 @@
 [
   {
+    "id": "rrb-alp-cen-01-2026-zone-wise-result-and-cutoff-2026",
+    "tgMessageId": 214,
+    "publishedAt": "2026-12-29T14:46:50.000Z",
+    "category": "Results",
+    "categorySlug": "result",
+    "status": "Zone-Wise PDF Released",
+    "title": "RRB ALP CEN 01/2026 Zone-Wise Result & Cutoff 2026",
+    "organization": "RRB",
+    "vacancies": "",
+    "eligibility": "",
+    "posts": "Assistant Loco Pilot (ALP) — CEN 01/2026",
+    "dates": [
+      {
+        "label": "CBT-1 Result Date",
+        "value": "29 December 2026"
+      },
+      {
+        "label": "CBT-2 Exam (Tentative)",
+        "value": "02 – 03 February 2027"
+      }
+    ],
+    "notes": [
+      "Zone-wise CBT-1 result PDF and normalised cut-off marks released (including RRB Ajmer) for CEN 01/2026.",
+      "Shortlisted candidates proceed to CBT-2, tentatively scheduled for 02 – 03 February 2027.",
+      "Check your regional zone result PDF and scorecard via the official Indian Railways RRB portal."
+    ],
+    "officialUrl": "https://rrb.indianrailways.gov.in/",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/results/rrb-alp-cen-01-2026-zone-wise-result-and-cutoff-2026",
+    "tags": [
+      "Result",
+      "RRB",
+      "GovtJobs",
+      "ExamDak"
+    ]
+  },
+  {
+    "id": "sbi-probationary-officer-po-final-result-2026",
+    "tgMessageId": 213,
+    "publishedAt": "2026-12-29T13:38:39.000Z",
+    "category": "Results",
+    "categorySlug": "result",
+    "status": "Released",
+    "title": "SBI Probationary Officer (PO) Final Result 2026",
+    "organization": "SBI",
+    "vacancies": "1500",
+    "eligibility": "",
+    "posts": "Probationary Officer (Advt. CRPD/PO/2026-27/09)",
+    "dates": [
+      {
+        "label": "Final Result Date",
+        "value": "29 December 2026"
+      }
+    ],
+    "notes": [
+      "Final merit list PDF declared on 29 December 2026 for Advt. CRPD/PO/2026-27/09 (1,500 vacancies; 1,501 candidates provisionally selected).",
+      "Visit SBI Careers -> Current Openings and search your roll number in the final result PDF."
+    ],
+    "officialUrl": "https://sbi.co.in/web/careers",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/results/sbi-probationary-officer-po-final-result-2026",
+    "tags": [
+      "Result",
+      "SBI",
+      "BankJobs",
+      "GovtJobs",
+      "ExamDak"
+    ]
+  },
+  {
+    "id": "bpsc-aedo-exam-date-2027",
+    "tgMessageId": 212,
+    "publishedAt": "2026-12-29T13:32:42.000Z",
+    "category": "Exam Updates",
+    "categorySlug": "exam-update",
+    "status": "Released",
+    "title": "BPSC AEDO Exam Date 2027",
+    "organization": "BPSC",
+    "vacancies": "935",
+    "eligibility": "",
+    "posts": "Assistant Education Development Officer (AEDO)",
+    "dates": [
+      {
+        "label": "Exam Date (Tentative)",
+        "value": "25 May – 01 June 2027"
+      }
+    ],
+    "notes": [
+      "BPSC has notified the tentative written exam window for Assistant Education Development Officer (AEDO, 935 posts) as 25 May to 01 June 2027.",
+      "Verify the official exam calendar and subsequent notices on the BPSC website."
+    ],
+    "officialUrl": "https://bpsc.bihar.gov.in/",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/notifications/bpsc-aedo-exam-date-2027",
+    "tags": [
+      "ExamUpdate",
+      "BPSC",
+      "GovtJobs",
+      "ExamDak"
+    ]
+  },
+  {
+    "id": "bpsc-school-teacher-tre-4-0-exam-date-2027",
+    "tgMessageId": 211,
+    "publishedAt": "2026-12-29T13:29:38.000Z",
+    "category": "Exam Updates",
+    "categorySlug": "exam-update",
+    "status": "Released",
+    "title": "BPSC School Teacher TRE 4.0 Exam Date 2027",
+    "organization": "BPSC",
+    "vacancies": "",
+    "eligibility": "",
+    "posts": "School Teacher (TRE 4.0)",
+    "dates": [
+      {
+        "label": "Exam Date (Tentative)",
+        "value": "24 – 27 April 2027"
+      }
+    ],
+    "notes": [
+      "BPSC has notified tentative exam dates for School Teacher TRE 4.0 as 24 to 27 April 2027.",
+      "Dates are tentative and subject to revision; verify the latest calendar notice on the official BPSC portal."
+    ],
+    "officialUrl": "https://bpsc.bihar.gov.in/",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/notifications/bpsc-school-teacher-tre-4-0-exam-date-2027",
+    "tags": [
+      "ExamUpdate",
+      "BPSC",
+      "GovtJobs",
+      "ExamDak"
+    ]
+  },
+  {
+    "id": "rrb-ntpc-10-2-ug-admit-card-2026-02-jan-2027-exam",
+    "tgMessageId": 210,
+    "publishedAt": "2026-12-29T12:54:32.000Z",
+    "category": "Admit Cards",
+    "categorySlug": "admit-card",
+    "status": "Released",
+    "title": "RRB NTPC 10+2 UG Admit Card 2026 (02 Jan 2027 Exam)",
+    "organization": "RRB",
+    "vacancies": "",
+    "eligibility": "",
+    "posts": "NTPC Undergraduate (10+2 Level) — CEN 07/2026",
+    "dates": [
+      {
+        "label": "Admit Card Release",
+        "value": "29 December 2026"
+      },
+      {
+        "label": "Exam Date",
+        "value": "02 January 2027"
+      }
+    ],
+    "notes": [
+      "E-call letters released for candidates scheduled on 02 January 2027 (issued 4 days before each shift).",
+      "Download using Registration Number and Date of Birth on the official Indian Railways RRB portal and carry an original photo ID to the centre."
+    ],
+    "officialUrl": "https://rrb.indianrailways.gov.in/",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/admit-card/rrb-ntpc-10-2-ug-admit-card-2026-02-jan-2027-exam",
+    "tags": [
+      "AdmitCard",
+      "RRB",
+      "GovtJobs",
+      "ExamDak"
+    ]
+  },
+  {
+    "id": "oicl-administrative-officer-ao-scale-i-online-form-2027",
+    "tgMessageId": 209,
+    "publishedAt": "2026-12-29T12:17:11.000Z",
+    "category": "Latest Jobs",
+    "categorySlug": "job-form",
+    "status": "Applications Open",
+    "title": "OICL Administrative Officer (AO) Scale-I Online Form 2027",
+    "organization": "OICL",
+    "vacancies": "596",
+    "eligibility": "Graduation or relevant professional degree (discipline-wise as per notification); Age 21-30 years",
+    "posts": "Administrative Officer Scale-I (200 Generalist + 396 Specialist)",
+    "dates": [
+      {
+        "label": "Start Date",
+        "value": "29 December 2026"
+      },
+      {
+        "label": "Last Date",
+        "value": "12 January 2027"
+      },
+      {
+        "label": "Prelims Exam (Tentative)",
+        "value": "25 January 2027"
+      },
+      {
+        "label": "Mains Exam (Tentative)",
+        "value": "07 March 2027"
+      }
+    ],
+    "notes": [
+      "Oriental Insurance Company Limited (OICL) official notification covers 596 Scale-I AO posts (including backlog vacancies).",
+      "Read the detailed notification and apply online under the Careers section of the official OICL website before 12 January 2027."
+    ],
+    "officialUrl": "https://www.orientalinsurance.org.in/",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/latest-jobs/oicl-administrative-officer-ao-scale-i-online-form-2027",
+    "tags": [
+      "JobOnlineForm",
+      "OICL",
+      "InsuranceJobs",
+      "GovtJobs",
+      "ExamDak"
+    ]
+  },
+  {
+    "id": "ssc-combined-hindi-translators-jht-paper-ii-exam-date-2027",
+    "tgMessageId": 208,
+    "publishedAt": "2026-12-29T11:51:09.000Z",
+    "category": "Exam Updates",
+    "categorySlug": "exam-update",
+    "status": "Released",
+    "title": "SSC Combined Hindi Translators (JHT) Paper-II Exam Date 2027",
+    "organization": "SSC",
+    "vacancies": "",
+    "eligibility": "",
+    "posts": "Junior Hindi Translator / Combined Hindi Translators",
+    "dates": [
+      {
+        "label": "Paper-II Exam Date",
+        "value": "20 January 2027"
+      }
+    ],
+    "notes": [
+      "Paper-II (Descriptive Paper, 200 marks, 2 hours) is scheduled for 20 January 2027.",
+      "Paper-I qualified candidates should verify notice and upcoming admit card updates on the official SSC portal."
+    ],
+    "officialUrl": "https://ssc.gov.in/",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/notifications/ssc-combined-hindi-translators-jht-paper-ii-exam-date-2027",
+    "tags": [
+      "ExamUpdate",
+      "SSC",
+      "GovtJobs",
+      "ExamDak"
+    ]
+  },
+  {
+    "id": "railway-rrb-isolated-categories-application-status-2026",
+    "tgMessageId": 207,
+    "publishedAt": "2026-12-29T11:33:20.000Z",
+    "category": "Exam Updates",
+    "categorySlug": "exam-update",
+    "status": "Status Released",
+    "title": "Railway RRB Isolated Categories Application Status 2026",
+    "organization": "RRB",
+    "vacancies": "191",
+    "eligibility": "",
+    "posts": "Isolated & Ministerial Categories (CEN 09/2026)",
+    "dates": [
+      {
+        "label": "Exam Date",
+        "value": "11 – 12 January 2027"
+      }
+    ],
+    "notes": [
+      "Application scrutiny status released for CEN 09/2026 (Isolated & Ministerial Categories, 191 posts).",
+      "Log in on the official RRB Apply portal with Registration Number and Password / Date of Birth to check acceptance or rejection status."
+    ],
+    "officialUrl": "https://www.rrbapply.gov.in/",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/notifications/railway-rrb-isolated-categories-application-status-2026",
+    "tags": [
+      "ExamUpdate",
+      "RRB",
+      "GovtJobs",
+      "ExamDak"
+    ]
+  },
+  {
+    "id": "bihar-ethanol-vehicle-incentive-policy-2026-up-to-rs-1-lakh-subsidy",
+    "tgMessageId": 206,
+    "publishedAt": "2026-12-29T10:34:45.000Z",
+    "category": "Exam Updates",
+    "categorySlug": "exam-update",
+    "status": "Policy Notified",
+    "title": "Bihar Ethanol Vehicle Incentive Policy 2026 (Up to Rs 1 Lakh Subsidy)",
+    "organization": "Transport Dept, Govt of Bihar",
+    "vacancies": "",
+    "eligibility": "Buyers of Type-Approved E-85 / E-100 flex-fuel vehicles purchased & registered in Bihar",
+    "posts": "",
+    "dates": [
+      {
+        "label": "Policy Period",
+        "value": "5 Years from Gazette Notification"
+      }
+    ],
+    "notes": [
+      "Four-Wheeler Subsidy: Rs 1,00,000 for women buyers and Rs 50,000 for male buyers.",
+      "Two-Wheeler Subsidy: Rs 50,000 for women buyers and Rs 25,000 for male buyers.",
+      "75% concession on motor vehicle tax and registration fee for eligible E-85 / E-100 vehicles (standard E-20 petrol vehicles are excluded).",
+      "Check the official Transport Dept Bihar notifications and Parivahan portal for implementation guidelines."
+    ],
+    "officialUrl": "https://parivahan.gov.in/",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/notifications/bihar-ethanol-vehicle-incentive-policy-2026-up-to-rs-1-lakh-subsidy",
+    "tags": [
+      "SarkariYojana",
+      "Bihar",
+      "EthanolPolicy",
+      "ExamDak"
+    ]
+  },
+  {
+    "id": "air-force-school-darbhanga-recruitment-2026-19-posts",
+    "tgMessageId": 205,
+    "publishedAt": "2026-12-29T08:31:16.000Z",
+    "category": "Latest Jobs",
+    "categorySlug": "job-form",
+    "status": "Applications Open",
+    "title": "Air Force School Darbhanga Recruitment 2026 (19 Posts)",
+    "organization": "Air Force School Darbhanga",
+    "vacancies": "19",
+    "eligibility": "10th Pass (Helper) / 12th + D.El.Ed or NTT / Graduation / B.Com (post-wise)",
+    "posts": "PRT (06), Helper (06), Balvatika Teacher (04), Clerk (01), Account Assistant (01), Part-Time Computer Instructor (01)",
+    "dates": [
+      {
+        "label": "Start Date",
+        "value": "26 December 2026"
+      },
+      {
+        "label": "Last Date",
+        "value": "11 January 2027"
+      }
+    ],
+    "notes": [
+      "Age Limit (as on 01 July 2026): 21 to 50 years for teaching & Helper posts; 25 to 50 years for Clerk & Account Assistant.",
+      "Mode: Offline (hand/post to Air Force Station, Darbhanga - 846005) or via official school email before 11 January 2027."
+    ],
+    "officialUrl": "",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/latest-jobs/air-force-school-darbhanga-recruitment-2026-19-posts",
+    "tags": [
+      "JobOnlineForm",
+      "TeachingJobs",
+      "BiharJobs",
+      "GovtJobs",
+      "ExamDak"
+    ]
+  },
+  {
+    "id": "assam-rifles-technical-tradesman-online-re-open-form-2026",
+    "tgMessageId": 204,
+    "publishedAt": "2026-12-29T10:58:44.000Z",
+    "category": "Latest Jobs",
+    "categorySlug": "job-form",
+    "status": "Applications Re-Opened",
+    "title": "Assam Rifles Technical / Tradesman Online Re-Open Form 2026",
+    "organization": "Assam Rifles",
+    "vacancies": "354",
+    "eligibility": "10th / 12th / ITI / Diploma (trade-wise as per notification)",
+    "posts": "Warrant Officer, Havildar & Rifleman (Technical & Tradesman)",
+    "dates": [
+      {
+        "label": "Re-Open Start Date",
+        "value": "29 December 2026"
+      },
+      {
+        "label": "Last Date",
+        "value": "18 January 2027"
+      },
+      {
+        "label": "Rally Date (Tentative)",
+        "value": "18 January 2027 onwards"
+      }
+    ],
+    "notes": [
+      "Online application window reopened for 354 Group C Technical & Tradesman Recruitment Rally 2026 posts.",
+      "Apply online via the official Assam Rifles recruitment portal before 18 January 2027."
+    ],
+    "officialUrl": "https://www.assamrifles.gov.in/",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/latest-jobs/assam-rifles-technical-tradesman-online-re-open-form-2026",
+    "tags": [
+      "JobOnlineForm",
+      "AssamRifles",
+      "GovtJobs",
+      "ExamDak"
+    ]
+  },
+  {
     "id": "rrb-ntpc-10-2-ug-exam-city-details-2026-08-jan-2027-exam",
     "tgMessageId": 203,
     "publishedAt": "2026-12-29T08:01:50.000Z",
