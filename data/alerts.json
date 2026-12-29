@@ -1,5 +1,67 @@
 [
   {
+    "id": "rrb-ntpc-10-2-ug-exam-city-details-2026-08-jan-2027-exam",
+    "tgMessageId": 203,
+    "publishedAt": "2026-12-29T08:01:50.000Z",
+    "category": "Admit Cards",
+    "categorySlug": "admit-card",
+    "status": "Released",
+    "title": "RRB NTPC 10+2 UG Exam City Details 2026 (08 Jan 2027 Exam)",
+    "organization": "RRB",
+    "vacancies": "",
+    "eligibility": "",
+    "posts": "",
+    "dates": [
+      {
+        "label": "Exam Date",
+        "value": "08 January 2027"
+      }
+    ],
+    "notes": [
+      "Exam city intimation slip released for the 08 January 2027 CBT-1 shift (CEN 07/2026).",
+      "Log in with Registration Number and Date of Birth on your regional RRB official website to check allotted exam city, shift timing, and travel pass (where eligible)."
+    ],
+    "officialUrl": "https://www.rrbcdg.gov.in/",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/admit-card/rrb-ntpc-10-2-ug-exam-city-details-2026-08-jan-2027-exam",
+    "tags": [
+      "AdmitCard",
+      "RRB",
+      "GovtJobs",
+      "ExamDak"
+    ]
+  },
+  {
+    "id": "cisf-asi-paramedical-staff-answer-key-2026",
+    "tgMessageId": 202,
+    "publishedAt": "2026-12-29T06:28:05.000Z",
+    "category": "Answer Keys",
+    "categorySlug": "answer-key",
+    "status": "Released",
+    "title": "CISF ASI Paramedical Staff Answer Key 2026",
+    "organization": "CISF",
+    "vacancies": "",
+    "eligibility": "",
+    "posts": "",
+    "dates": [
+      {
+        "label": "Exam Date",
+        "value": "26 December 2026"
+      }
+    ],
+    "notes": [
+      "Provisional answer key and response sheet released on the official CISF recruitment portal.",
+      "Log in with Registration Number / Roll Number and Password / Date of Birth to view your answer key and raise objections."
+    ],
+    "officialUrl": "https://cisfrectt.cisf.gov.in/",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/answer-key/cisf-asi-paramedical-staff-answer-key-2026",
+    "tags": [
+      "AnswerKey",
+      "CISF",
+      "GovtJobs",
+      "ExamDak"
+    ]
+  },
+  {
     "id": "pariksha-pe-charcha-2027-registration",
     "tgMessageId": 201,
     "publishedAt": "2026-12-29T05:29:28.212Z",
