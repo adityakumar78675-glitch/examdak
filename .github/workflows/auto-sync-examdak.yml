@@ -1,0 +1,56 @@
+name: ExamDak 24/7 Cloud Auto-Sync
+
+on:
+  schedule:
+    # Runs every 20 minutes, 24/7 on GitHub cloud servers (GitHub may jitter slightly under load)
+    - cron: "*/20 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: examdak-auto-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Run ExamDak Auto-Sync
+        env:
+          WEBSITE_API_TOKEN: ${{ secrets.WEBSITE_API_TOKEN }}
+          WEBSITE_API_URL: ${{ secrets.WEBSITE_API_URL }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: node scripts/auto_sync.mjs
+
+      - name: Commit, push, and trigger GitHub Pages build (only if changed)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- data/alerts.json data/sync_state.json index.html README.md; then
+            echo "No alert changes detected; skipping commit and Pages rebuild."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/alerts.json data/sync_state.json index.html README.md
+          git commit -m "chore(sync): auto-publish new ExamDak alerts"
+          git push
+
+          # Pushes made with GITHUB_TOKEN do not automatically trigger legacy branch-based Pages builds.
+          # Explicitly request a Pages rebuild so the live site stays updated 24/7.
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "::warning::Could not trigger legacy Pages build via API; switch Pages source to GitHub Actions if needed."
