@@ -1,5 +1,60 @@
 [
   {
+    "id": "nta-jee-mains-session-i-exam-city-details-2027",
+    "tgMessageId": 223,
+    "publishedAt": "2026-12-30T15:18:57.000Z",
+    "category": "Admit Cards",
+    "categorySlug": "admit-card",
+    "status": "Released",
+    "title": "NTA JEE Mains Session I Exam City Details 2027",
+    "organization": "JEE Main",
+    "vacancies": "",
+    "eligibility": "",
+    "posts": "",
+    "dates": [
+      {
+        "label": "Exam Date",
+        "value": "20, 21, 22, 23, 24 & 28 January 2027"
+      }
+    ],
+    "notes": [
+      "Verify official notification details and dates directly on jeemain.nta.nic.in."
+    ],
+    "officialUrl": "https://jeemain.nta.nic.in/",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/admit-card/nta-jee-mains-session-i-exam-city-details-2027",
+    "tags": [
+      "AdmitCard",
+      "JEEMain",
+      "GovtJobs",
+      "ExamDak"
+    ]
+  },
+  {
+    "id": "upsssc-pet-result-2026",
+    "tgMessageId": 222,
+    "publishedAt": "2026-12-30T14:54:47.000Z",
+    "category": "Results",
+    "categorySlug": "result",
+    "status": "Released",
+    "title": "UPSSSC PET Result 2026",
+    "organization": "UPSSSC",
+    "vacancies": "",
+    "eligibility": "",
+    "posts": "",
+    "dates": [],
+    "notes": [
+      "Verify official notification details and dates directly on upsssc.gov.in."
+    ],
+    "officialUrl": "https://upsssc.gov.in/ResultsDire.aspx",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/results/upsssc-pet-result-2026",
+    "tags": [
+      "Result",
+      "UPSSSC",
+      "GovtJobs",
+      "ExamDak"
+    ]
+  },
+  {
     "id": "railway-rrb-technician-gr-iii-result-score-card-2026",
     "tgMessageId": 218,
     "publishedAt": "2026-12-30T12:37:15.000Z",

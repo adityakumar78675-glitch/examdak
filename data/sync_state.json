@@ -1,10 +1,10 @@
 {
-  "sarkariExamLastId": 12753,
+  "sarkariExamLastId": 12755,
   "onlineUpdateLastId": 16673,
-  "nextFallbackTgMessageId": 222,
-  "lastRunAt": "2026-12-30T13:06:21.678Z",
-  "lastSyncedAt": "2026-12-30T13:06:21.678Z",
-  "totalSynced": 7,
+  "nextFallbackTgMessageId": 224,
+  "lastRunAt": "2026-12-30T20:22:20.855Z",
+  "lastSyncedAt": "2026-12-30T20:22:20.855Z",
+  "totalSynced": 9,
   "seenSourceIds": [
     "SarkariExam_info/12743",
     "SarkariExam_info/12749",
@@ -21,7 +21,9 @@
     "SarkariExam_info/12751",
     "SarkariExam_info/12752",
     "onlineupdatestn/16669",
-    "onlineupdatestn/16671"
+    "onlineupdatestn/16671",
+    "SarkariExam_info/12754",
+    "SarkariExam_info/12755"
   ],
   "seenKeys": [
     "job-form::adhikari-rajbhasha-sbi-sco",
@@ -273,6 +275,9 @@
     "job-form::01/2028-ac-coast-guard-indian",
     "job-form::bank-generalist-maharashtra-of-officer",
     "exam-update::12th-date-inter-upsssc",
-    "result::graduate-ntpc-result-rrb"
+    "result::graduate-ntpc-result-rrb",
+    "exam-update::bihar-calendar-gad-government-holiday",
+    "result::pet-result-upsssc",
+    "admit-card::city-details-jee-mains-nta-session"
   ]
 }
