@@ -1,11 +1,13 @@
 {
-  "sarkariExamLastId": 12742,
-  "onlineUpdateLastId": 16667,
-  "nextFallbackTgMessageId": 216,
-  "lastRunAt": null,
-  "lastSyncedAt": null,
-  "totalSynced": 0,
-  "seenSourceIds": [],
+  "sarkariExamLastId": 12743,
+  "onlineUpdateLastId": 16668,
+  "nextFallbackTgMessageId": 217,
+  "lastRunAt": "2026-12-30T07:07:35.907Z",
+  "lastSyncedAt": "2026-12-30T07:07:35.907Z",
+  "totalSynced": 1,
+  "seenSourceIds": [
+    "SarkariExam_info/12743"
+  ],
   "seenKeys": [
     "job-form::adhikari-rajbhasha-sbi-sco",
     "result::01/2026-alp-result-rrb",
@@ -214,6 +216,7 @@
     "result::marks-pre-ras-result-rpsc",
     "result::cbt1-engineer-je-junior-rrb",
     "exam-update::date-group-nbems-skill-test",
-    "result::constable-delhi-executive-police-result-ssc"
+    "result::constable-delhi-executive-police-result-ssc",
+    "exam-update::01/2026-alp-cbt2-date-rrb"
   ]
 }

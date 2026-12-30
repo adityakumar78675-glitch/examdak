@@ -1,5 +1,35 @@
 [
   {
+    "id": "rrb-alp-cen-01-2026-cbt-ii-exam-date",
+    "tgMessageId": 216,
+    "publishedAt": "2026-12-30T06:53:48.000Z",
+    "category": "Exam Updates",
+    "categorySlug": "exam-update",
+    "status": "Exam Date Out",
+    "title": "RRB ALP CEN 01/2026 CBT-II Exam Date",
+    "organization": "RRB",
+    "vacancies": "",
+    "eligibility": "",
+    "posts": "",
+    "dates": [
+      {
+        "label": "CBT-II Exam Date",
+        "value": "02 – 03 February 2027"
+      }
+    ],
+    "notes": [
+      "Zone Wise Result & Cutoff: PDF Available"
+    ],
+    "officialUrl": "https://www.rrbcdg.gov.in/",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app",
+    "tags": [
+      "ExamUpdate",
+      "RRB",
+      "GovtJobs",
+      "ExamDak"
+    ]
+  },
+  {
     "id": "sbi-sco-rajbhasha-adhikari-online-form-2026",
     "tgMessageId": 215,
     "publishedAt": "2026-12-30T05:42:05.000Z",
@@ -321,6 +351,45 @@
     ]
   },
   {
+    "id": "assam-rifles-technical-tradesman-online-re-open-form-2026",
+    "tgMessageId": 204,
+    "publishedAt": "2026-12-29T10:58:44.000Z",
+    "category": "Latest Jobs",
+    "categorySlug": "job-form",
+    "status": "Applications Re-Opened",
+    "title": "Assam Rifles Technical / Tradesman Online Re-Open Form 2026",
+    "organization": "Assam Rifles",
+    "vacancies": "354",
+    "eligibility": "10th / 12th / ITI / Diploma (trade-wise as per notification)",
+    "posts": "Warrant Officer, Havildar & Rifleman (Technical & Tradesman)",
+    "dates": [
+      {
+        "label": "Re-Open Start Date",
+        "value": "29 December 2026"
+      },
+      {
+        "label": "Last Date",
+        "value": "18 January 2027"
+      },
+      {
+        "label": "Rally Date (Tentative)",
+        "value": "18 January 2027 onwards"
+      }
+    ],
+    "notes": [
+      "Online application window reopened for 354 Group C Technical & Tradesman Recruitment Rally 2026 posts.",
+      "Apply online via the official Assam Rifles recruitment portal before 18 January 2027."
+    ],
+    "officialUrl": "https://www.assamrifles.gov.in/",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/latest-jobs/assam-rifles-technical-tradesman-online-re-open-form-2026",
+    "tags": [
+      "JobOnlineForm",
+      "AssamRifles",
+      "GovtJobs",
+      "ExamDak"
+    ]
+  },
+  {
     "id": "bihar-ethanol-vehicle-incentive-policy-2026-up-to-rs-1-lakh-subsidy",
     "tgMessageId": 206,
     "publishedAt": "2026-12-29T10:34:45.000Z",
@@ -385,45 +454,6 @@
       "JobOnlineForm",
       "TeachingJobs",
       "BiharJobs",
-      "GovtJobs",
-      "ExamDak"
-    ]
-  },
-  {
-    "id": "assam-rifles-technical-tradesman-online-re-open-form-2026",
-    "tgMessageId": 204,
-    "publishedAt": "2026-12-29T10:58:44.000Z",
-    "category": "Latest Jobs",
-    "categorySlug": "job-form",
-    "status": "Applications Re-Opened",
-    "title": "Assam Rifles Technical / Tradesman Online Re-Open Form 2026",
-    "organization": "Assam Rifles",
-    "vacancies": "354",
-    "eligibility": "10th / 12th / ITI / Diploma (trade-wise as per notification)",
-    "posts": "Warrant Officer, Havildar & Rifleman (Technical & Tradesman)",
-    "dates": [
-      {
-        "label": "Re-Open Start Date",
-        "value": "29 December 2026"
-      },
-      {
-        "label": "Last Date",
-        "value": "18 January 2027"
-      },
-      {
-        "label": "Rally Date (Tentative)",
-        "value": "18 January 2027 onwards"
-      }
-    ],
-    "notes": [
-      "Online application window reopened for 354 Group C Technical & Tradesman Recruitment Rally 2026 posts.",
-      "Apply online via the official Assam Rifles recruitment portal before 18 January 2027."
-    ],
-    "officialUrl": "https://www.assamrifles.gov.in/",
-    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/latest-jobs/assam-rifles-technical-tradesman-online-re-open-form-2026",
-    "tags": [
-      "JobOnlineForm",
-      "AssamRifles",
       "GovtJobs",
       "ExamDak"
     ]
