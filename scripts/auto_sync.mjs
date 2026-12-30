@@ -32,7 +32,7 @@
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
-import { fileURLToPath } from "node:url";
+import { fileURLToPath, pathToFileURL } from "node:url";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -1106,19 +1106,46 @@ function extractCoreTokens(title) {
   );
 }
 
+const ROMAN_GRADE_MAP = {
+  i: "1",
+  ii: "2",
+  iii: "3",
+  iv: "4",
+  v: "5",
+  vi: "6",
+  vii: "7",
+  viii: "8",
+  ix: "9",
+  x: "10",
+};
+
 function extractCycleCodes(text) {
   const matches = String(text || "").match(/\b\d{1,2}\/20\d{2}\b/g) || [];
   return new Set(matches.map((m) => m.toLowerCase()));
 }
 
-function hasConflictingCycleCodes(aText, bText) {
-  const aCodes = extractCycleCodes(aText);
-  const bCodes = extractCycleCodes(bText);
-  if (aCodes.size === 0 || bCodes.size === 0) return false;
-  for (const code of aCodes) {
-    if (bCodes.has(code)) return false;
+function extractGradeCodes(text) {
+  const re = /\b(?:gr|grade)\.?\s*[-–—]?\s*(viii|vii|vi|iv|ix|iii|ii|i|v|x|\d{1,2})\b/gi;
+  const codes = new Set();
+  for (const m of String(text || "").matchAll(re)) {
+    const raw = m[1].toLowerCase();
+    codes.add(ROMAN_GRADE_MAP[raw] || String(Number.parseInt(raw, 10)));
+  }
+  return codes;
+}
+
+function setsConflict(aSet, bSet) {
+  if (aSet.size === 0 || bSet.size === 0) return false;
+  for (const code of aSet) {
+    if (bSet.has(code)) return false;
   }
   return true;
+}
+
+function hasConflictingCycleCodes(aText, bText) {
+  if (setsConflict(extractCycleCodes(aText), extractCycleCodes(bText))) return true;
+  if (setsConflict(extractGradeCodes(aText), extractGradeCodes(bText))) return true;
+  return false;
 }
 
 /**
@@ -1951,6 +1978,56 @@ function runSelfTests() {
     false
   );
 
+  // Roman & numeric grade suffixes must stay distinct (e.g. Gr-I vs Gr-III, Grade 1 vs Grade 3)
+  const gradeExisting = [
+    {
+      title: "Railway RRB Technician Gr-I Result / Score Card 2026",
+      categorySlug: "result",
+      organization: "RRB",
+    },
+    {
+      title: "Railway RRB Technician Grade 1 Signal Result 2026",
+      categorySlug: "result",
+      organization: "RRB",
+    },
+  ];
+  assert.equal(
+    isDuplicateAlert(
+      { title: "Railway RRB Technician Gr-III Result, Cutoff & Score Card 2026", categorySlug: "result", organization: "RRB" },
+      gradeExisting
+    ).duplicate,
+    false
+  );
+  assert.equal(
+    isDuplicateAlert(
+      { title: "Railway RRB Technician Gr-II Result 2026", categorySlug: "result", organization: "RRB" },
+      gradeExisting
+    ).duplicate,
+    false
+  );
+  assert.equal(
+    isDuplicateAlert(
+      { title: "Railway RRB Technician Gr-IV Result 2026", categorySlug: "result", organization: "RRB" },
+      gradeExisting
+    ).duplicate,
+    false
+  );
+  assert.equal(
+    isDuplicateAlert(
+      { title: "Railway RRB Technician Grade 3 Signal Result 2026", categorySlug: "result", organization: "RRB" },
+      gradeExisting
+    ).duplicate,
+    false
+  );
+  // Same grade expressed as Roman vs numeric should NOT conflict
+  assert.equal(
+    isDuplicateAlert(
+      { title: "Railway RRB Technician Gr-I Signal Result 2026", categorySlug: "result", organization: "RRB" },
+      gradeExisting
+    ).duplicate,
+    true
+  );
+
   // 4. Official URL & residue guards
   assert.equal(isOfficialUrl("https://ssc.gov.in/portal"), "https://ssc.gov.in/portal");
   assert.equal(isOfficialUrl("http://ssc.gov.in/portal"), null); // block HTTP
@@ -2232,11 +2309,17 @@ async function main() {
   );
 }
 
-main().catch((err) => {
-  const secrets = [
-    process.env.WEBSITE_API_TOKEN || "",
-    process.env.TELEGRAM_BOT_TOKEN || "",
-  ];
-  console.error(`[ERROR] ${redactSecrets(err?.message || err, secrets)}`);
-  process.exit(1);
-});
+const isCliEntrypoint =
+  Boolean(process.argv[1]) &&
+  pathToFileURL(path.resolve(process.argv[1])).href === import.meta.url;
+
+if (isCliEntrypoint) {
+  main().catch((err) => {
+    const secrets = [
+      process.env.WEBSITE_API_TOKEN || "",
+      process.env.TELEGRAM_BOT_TOKEN || "",
+    ];
+    console.error(`[ERROR] ${redactSecrets(err?.message || err, secrets)}`);
+    process.exit(1);
+  });
+}
