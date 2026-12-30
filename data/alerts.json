@@ -1,7 +1,246 @@
 [
   {
-    "id": "rrb-alp-cen-01-2026-cbt-ii-exam-date",
+    "id": "railway-rrb-technician-gr-iii-result-score-card-2026",
+    "tgMessageId": 218,
+    "publishedAt": "2026-12-30T12:37:15.000Z",
+    "category": "Results",
+    "categorySlug": "result",
+    "status": "Score Card & Result Out",
+    "title": "Railway RRB Technician Gr-III Result, Cutoff & Score Card 2026",
+    "organization": "RRB",
+    "vacancies": "",
+    "eligibility": "",
+    "posts": "Technician Grade-III (CEN 02/2026)",
+    "dates": [
+      {
+        "label": "CBT Exam Dates",
+        "value": "06 – 09 October 2026"
+      },
+      {
+        "label": "Result & Cutoff Date",
+        "value": "30 December 2026"
+      },
+      {
+        "label": "Score Card Window",
+        "value": "30 December 2026 – 13 January 2027"
+      }
+    ],
+    "notes": [
+      "Zone-wise result PDFs (roll numbers shortlisted for Document Verification) and category-wise cutoff marks released on 30 December 2026 for CEN 02/2026 Technician Grade-III.",
+      "Individual Score Card download window is active from 30 December 2026 (6:00 PM) to 13 January 2027 via Registration Number and Date of Birth.",
+      "Next Stage: Document Verification (DV) and Medical Examination. Check your regional RRB zone portal via the official Indian Railways RRB hub."
+    ],
+    "officialUrl": "https://rrb.indianrailways.gov.in/",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/results/railway-rrb-technician-gr-iii-result-cutoff-and-score-card-2026",
+    "tags": [
+      "Result",
+      "RRB",
+      "RailwayJobs",
+      "GovtJobs",
+      "ExamDak"
+    ]
+  },
+  {
+    "id": "bihar-government-holiday-calendar-2027",
+    "tgMessageId": 221,
+    "publishedAt": "2026-12-30T11:55:34.000Z",
+    "category": "Exam Updates",
+    "categorySlug": "exam-update",
+    "status": "Official Calendar Released",
+    "title": "Bihar Government Official Holiday Calendar 2027 (GAD List)",
+    "organization": "GAD Bihar",
+    "vacancies": "",
+    "eligibility": "Bihar State Govt Offices, Revenue Courts, Public Institutions & Banks",
+    "posts": "Annual Holiday List 2027 (Notification No. 19063)",
+    "dates": [
+      {
+        "label": "Notification Date",
+        "value": "15 October 2026"
+      },
+      {
+        "label": "Bank Annual Closing",
+        "value": "01 April 2027"
+      },
+      {
+        "label": "Republic Day / Bihar Diwas",
+        "value": "26 Jan / 22 Mar 2027"
+      },
+      {
+        "label": "Holi / Diwali / Chhath",
+        "value": "23–24 Mar / 29 Oct / 04–05 Nov 2027"
+      }
+    ],
+    "notes": [
+      "Bihar GAD Notification No. 19063 (Gazette Extraordinary No. 1280) notifies the 2027 holiday calendar across 4 schedules.",
+      "Schedule 1: 12 General Holidays; Schedule 2: Optional/Restricted (max 3); Schedule 3: NI Act Public Holidays; Schedule 4: Bank Closing (01 April 2027).",
+      "Key Dates: Eid-ul-Fitr (10 Mar), Ram Navami (15 Apr), Independence Day (15 Aug), Diwali (29 Oct), Chhath (04–05 Nov), Christmas (25 Dec).",
+      "Access the official Gazette PDF via Bihar e-Gazette (egazette.bihar.gov.in)."
+    ],
+    "officialUrl": "https://egazette.bihar.gov.in/",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/notifications/bihar-government-official-holiday-calendar-2027-gad-list",
+    "tags": [
+      "ExamUpdate",
+      "Bihar",
+      "HolidayList2027",
+      "ExamDak"
+    ]
+  },
+  {
+    "id": "railway-rrc-ser-apprentice-online-form-2027",
+    "tgMessageId": 217,
+    "publishedAt": "2026-12-30T11:15:44.000Z",
+    "category": "Latest Jobs",
+    "categorySlug": "job-form",
+    "status": "Applications Open",
+    "title": "Railway RRC SER Apprentice Online Form 2027 (3,565 Posts)",
+    "organization": "RRC SER",
+    "vacancies": "3,565",
+    "eligibility": "10th Pass (min 50% aggregate) + ITI (NCVT/SCVT) in relevant trade; Age 15–24 yrs (as of 01 Jan 2027)",
+    "posts": "Act Apprentices (SER/P-HQ/RRC/PERS/ACT APPRENTICES/2026-27)",
+    "dates": [
+      {
+        "label": "Start Date",
+        "value": "30 December 2026"
+      },
+      {
+        "label": "Last Date",
+        "value": "29 January 2027 (11:59 PM)"
+      },
+      {
+        "label": "Age Cut-off",
+        "value": "01 January 2027"
+      }
+    ],
+    "notes": [
+      "3,565 Act Apprentice slots across South Eastern Railway: Kharagpur Div (1,156), Chakradharpur Div (958), Adra Div (675), Kharagpur Workshop (360), Ranchi Div (309), and Sini Workshop (107).",
+      "Application Fee: Rs 100 (General/OBC/EWS); Nil (SC/ST/PwBD/Female).",
+      "Selection: Merit list based on average percentage of Class 10th and ITI trade marks, followed by Document Verification.",
+      "Read the official notice and apply via the RRC South Eastern Railway portal (rrcser.co.in) before 29 January 2027."
+    ],
+    "officialUrl": "https://ser.indianrailways.gov.in/",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/latest-jobs/railway-rrc-ser-apprentice-online-form-2027-3-565-posts",
+    "tags": [
+      "JobOnlineForm",
+      "RRC",
+      "RailwayJobs",
+      "GovtJobs",
+      "ExamDak"
+    ]
+  },
+  {
+    "id": "iaf-group-c-ldc-offline-vacancy-2027",
+    "tgMessageId": 220,
+    "publishedAt": "2026-12-30T11:00:31.000Z",
+    "category": "Latest Jobs",
+    "categorySlug": "job-form",
+    "status": "Upcoming (02 Jan)",
+    "title": "Indian Air Force (IAF) Group 'C' LDC Vacancy 2027 (07 Posts)",
+    "organization": "Indian Air Force",
+    "vacancies": "07",
+    "eligibility": "12th Pass (10+2) + Typing 35 WPM English or 30 WPM Hindi; Age 18–25 yrs",
+    "posts": "Lower Division Clerk (LDC) — Group 'C' Civilian (Advt. No. 05/2026)",
+    "dates": [
+      {
+        "label": "Start Date",
+        "value": "02 January 2027"
+      },
+      {
+        "label": "Last Date (Offline)",
+        "value": "01 February 2027"
+      }
+    ],
+    "notes": [
+      "Advt. No. 05/2026 (Employment News 02 – 08 Jan 2027): 07 Group 'C' Civilian LDC posts (Kanpur, Trivandrum, New Delhi).",
+      "Pay Scale: Level-2 (Rs 19,900 – Rs 63,200). Age relaxation: +3 yrs OBC, +5 yrs SC/ST.",
+      "Selection: Written Exam + Qualifying Computer Typing Test.",
+      "Apply via Ordinary Post to the respective Air Force Station unit address in the official notification."
+    ],
+    "officialUrl": "https://indianairforce.nic.in/",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/latest-jobs/indian-air-force-iaf-group-c-ldc-vacancy-2027-07-posts",
+    "tags": [
+      "JobOnlineForm",
+      "IAF",
+      "DefenceJobs",
+      "ExamDak"
+    ]
+  },
+  {
+    "id": "haryana-special-tet-exam-date-2027",
     "tgMessageId": 216,
+    "publishedAt": "2026-12-30T10:47:34.000Z",
+    "category": "Exam Updates",
+    "categorySlug": "exam-update",
+    "status": "Exam Date Out",
+    "title": "Haryana Special TET Exam Date 2027",
+    "organization": "BSEH (Haryana)",
+    "vacancies": "",
+    "eligibility": "In-service Government School Teachers of Haryana (Level-1 PRT, Level-2 TGT & Level-3 PGT)",
+    "posts": "Special HTET 2027 (Level-1, Level-2 & Level-3)",
+    "dates": [
+      {
+        "label": "Exam Date",
+        "value": "10 January 2027 (Sunday)"
+      },
+      {
+        "label": "Exam Timing",
+        "value": "10:00 AM – 12:30 PM (150 minutes)"
+      }
+    ],
+    "notes": [
+      "Board of School Education Haryana (BSEH) has scheduled the Special Haryana Teacher Eligibility Test (Special HTET) 2027 for 10 January 2027 (10:00 AM to 12:30 PM).",
+      "Covers Level-1 (PRT), Level-2 (TGT), and Level-3 (PGT) exclusively for in-service government school teachers of Haryana.",
+      "Check admit card and exam centre instructions on the official BSEH portal before the exam date."
+    ],
+    "officialUrl": "https://bseh.org.in/",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/notifications/haryana-special-tet-exam-date-2027",
+    "tags": [
+      "ExamUpdate",
+      "BSEH",
+      "HTET",
+      "Haryana",
+      "ExamDak"
+    ]
+  },
+  {
+    "id": "bihar-drda-saran-computer-operator-vacancy-2027",
+    "tgMessageId": 219,
+    "publishedAt": "2026-12-30T09:01:54.000Z",
+    "category": "Latest Jobs",
+    "categorySlug": "job-form",
+    "status": "Applications Open",
+    "title": "Bihar DRDA Saran Computer Operator Vacancy 2027 (02 Posts)",
+    "organization": "DRDA Saran (Bihar)",
+    "vacancies": "02",
+    "eligibility": "12th Pass + 1-yr Computer Diploma + Hindi/English typing + 1-yr experience; Max Age 37 yrs",
+    "posts": "Computer Operator (Daily Wage, District Water & Sanitation Committee)",
+    "dates": [
+      {
+        "label": "Notification Date",
+        "value": "24 December 2026"
+      },
+      {
+        "label": "Last Date (Offline)",
+        "value": "09 January 2027 (5:00 PM)"
+      }
+    ],
+    "notes": [
+      "DRDA / District Water & Sanitation Committee, Saran (Chhapra) invites offline applications for 02 Computer Operator posts.",
+      "Pay: Rs 551/day (max 26 days/month, daily-wage basis).",
+      "Apply via Registered/Speed Post to: Deputy Development Commissioner, Saran, Chhapra, Bihar – 841301.",
+      "Verify notice and prescribed format on saran.nic.in (Recruitment section)."
+    ],
+    "officialUrl": "https://saran.nic.in/",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/latest-jobs/bihar-drda-saran-computer-operator-vacancy-2027-02-posts",
+    "tags": [
+      "JobOnlineForm",
+      "BiharJobs",
+      "DRDA",
+      "ExamDak"
+    ]
+  },
+  {
+    "id": "rrb-alp-cen-01-2026-cbt-ii-exam-date",
+    "tgMessageId": null,
     "publishedAt": "2026-12-30T06:53:48.000Z",
     "category": "Exam Updates",
     "categorySlug": "exam-update",

@@ -2,8 +2,8 @@ name: ExamDak 24/7 Cloud Auto-Sync
 
 on:
   schedule:
-    # Runs every 20 minutes, 24/7 on GitHub cloud servers (GitHub may jitter slightly under load)
-    - cron: "*/20 * * * *"
+    # Runs every 20 minutes off-peak (:07, :27, :47) to reduce GitHub cron load jitter/drops
+    - cron: "7,27,47 * * * *"
   workflow_dispatch:
 
 permissions:
