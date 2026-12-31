@@ -1,10 +1,10 @@
 {
-  "sarkariExamLastId": 12762,
+  "sarkariExamLastId": 12765,
   "onlineUpdateLastId": 16687,
-  "nextFallbackTgMessageId": 231,
-  "lastRunAt": "2026-12-31T11:56:25.556Z",
-  "lastSyncedAt": "2026-12-31T11:56:25.556Z",
-  "totalSynced": 18,
+  "nextFallbackTgMessageId": 232,
+  "lastRunAt": "2026-12-31T16:37:47.283Z",
+  "lastSyncedAt": "2026-12-31T16:37:47.283Z",
+  "totalSynced": 19,
   "seenSourceIds": [
     "SarkariExam_info/12743",
     "SarkariExam_info/12749",
@@ -44,7 +44,8 @@
     "onlineupdatestn/16684",
     "onlineupdatestn/16685",
     "onlineupdatestn/16686",
-    "onlineupdatestn/16687"
+    "onlineupdatestn/16687",
+    "SarkariExam_info/12764"
   ],
   "seenKeys": [
     "job-form::adhikari-rajbhasha-sbi-sco",
@@ -309,6 +310,13 @@
     "job-form::court-gurugram",
     "job-form::dsssb-group-b-c-07-2026",
     "job-form::mp-anganwadi-karyakarta-sahayika-2027",
-    "job-form::dsssb-nursing-officer"
+    "job-form::dsssb-nursing-officer",
+    "job-form::125-3-anganwadi-karyakarta-mp-sahayika",
+    "job-form::1-994-dsssb-group",
+    "job-form::94-court-district-gurugram",
+    "exam-update::cm-epic-facility-kamal-number-up-yojana",
+    "exam-update::1-bihar-electric-ev-lakh-rs-subsidy-up-vehicle",
+    "admit-card::city-details-jee-main-nta-session",
+    "result::bank-baroda-lbo-result"
   ]
 }

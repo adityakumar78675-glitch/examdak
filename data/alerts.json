@@ -1,45 +1,25 @@
 [
   {
-    "id": "mp-anganwadi-karyakarta-sahayika-recruitment-2027",
-    "tgMessageId": 229,
-    "publishedAt": "2026-12-31T09:50:25.000Z",
-    "category": "Latest Jobs",
-    "categorySlug": "job-form",
-    "status": "Applications Open",
-    "title": "MP Anganwadi Karyakarta & Sahayika Online Form 2027 (3,125 Posts)",
-    "organization": "WCD Madhya Pradesh",
-    "vacancies": "3,125",
-    "eligibility": "12th Pass (Female candidates only; post- & district-wise rules apply)",
-    "posts": "Anganwadi Karyakarta (Worker) & Sahayika (Helper) — Notice No. SAP-2/2026/6230",
-    "dates": [
-      {
-        "label": "Notification Date",
-        "value": "29 December 2026"
-      },
-      {
-        "label": "Start Date",
-        "value": "31 December 2026"
-      },
-      {
-        "label": "Last Date",
-        "value": "11 January 2027"
-      },
-      {
-        "label": "Correction Last Date",
-        "value": "13 January 2027"
-      }
-    ],
+    "id": "bank-of-baroda-lbo-result-2026",
+    "tgMessageId": 231,
+    "publishedAt": "2026-12-31T12:30:28.000Z",
+    "category": "Results",
+    "categorySlug": "result",
+    "status": "Released",
+    "title": "Bank Of Baroda LBO Result 2026",
+    "organization": "",
+    "vacancies": "",
+    "eligibility": "",
+    "posts": "",
+    "dates": [],
     "notes": [
-      "3,125 district-wise vacancies for Anganwadi Worker (Karyakarta) and Helper (Sahayika) across Madhya Pradesh (female candidates only).",
-      "Application Fee: Rs 100 + 18% GST (Rs 118) for all categories.",
-      "Apply online and verify district-wise vacancies & final closing time directly on chayan.mponline.gov.in."
+      "Verify official notification details and dates on the respective government portal."
     ],
-    "officialUrl": "https://chayan.mponline.gov.in/",
-    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/latest-jobs/mp-anganwadi-karyakarta-and-sahayika-online-form-2027-3-125-posts",
+    "officialUrl": "",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/results/bank-of-baroda-lbo-result-2026",
     "tags": [
-      "JobOnlineForm",
-      "MPAnganwadi",
-      "MPJobs",
+      "Result",
+      "BankJobs",
       "GovtJobs",
       "ExamDak"
     ]
@@ -86,6 +66,51 @@
       "DSSSB",
       "DelhiJobs",
       "NursingOfficer",
+      "ExamDak"
+    ]
+  },
+  {
+    "id": "mp-anganwadi-karyakarta-sahayika-recruitment-2027",
+    "tgMessageId": 229,
+    "publishedAt": "2026-12-31T09:50:25.000Z",
+    "category": "Latest Jobs",
+    "categorySlug": "job-form",
+    "status": "Applications Open",
+    "title": "MP Anganwadi Karyakarta & Sahayika Online Form 2027 (3,125 Posts)",
+    "organization": "WCD Madhya Pradesh",
+    "vacancies": "3,125",
+    "eligibility": "12th Pass (Female candidates only; post- & district-wise rules apply)",
+    "posts": "Anganwadi Karyakarta (Worker) & Sahayika (Helper) — Notice No. SAP-2/2026/6230",
+    "dates": [
+      {
+        "label": "Notification Date",
+        "value": "29 December 2026"
+      },
+      {
+        "label": "Start Date",
+        "value": "31 December 2026"
+      },
+      {
+        "label": "Last Date",
+        "value": "11 January 2027"
+      },
+      {
+        "label": "Correction Last Date",
+        "value": "13 January 2027"
+      }
+    ],
+    "notes": [
+      "3,125 district-wise vacancies for Anganwadi Worker (Karyakarta) and Helper (Sahayika) across Madhya Pradesh (female candidates only).",
+      "Application Fee: Rs 100 + 18% GST (Rs 118) for all categories.",
+      "Apply online and verify district-wise vacancies & final closing time directly on chayan.mponline.gov.in."
+    ],
+    "officialUrl": "https://chayan.mponline.gov.in/",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/latest-jobs/mp-anganwadi-karyakarta-and-sahayika-online-form-2027-3-125-posts",
+    "tags": [
+      "JobOnlineForm",
+      "MPAnganwadi",
+      "MPJobs",
+      "GovtJobs",
       "ExamDak"
     ]
   },
