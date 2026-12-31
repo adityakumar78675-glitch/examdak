@@ -1,40 +1,150 @@
 [
   {
-    "id": "gurugram-court-recruitment-2027",
-    "tgMessageId": 230,
-    "publishedAt": "2026-12-31T07:27:03.000Z",
+    "id": "mp-anganwadi-karyakarta-sahayika-recruitment-2027",
+    "tgMessageId": 229,
+    "publishedAt": "2026-12-31T09:50:25.000Z",
     "category": "Latest Jobs",
     "categorySlug": "job-form",
-    "status": "Active",
-    "title": "Gurugram Court Recruitment 2027",
-    "organization": "",
-    "vacancies": "",
-    "eligibility": "",
-    "posts": "",
-    "dates": [],
-    "notes": [
-      "Verify official notification details and dates on the respective government portal."
+    "status": "Applications Open",
+    "title": "MP Anganwadi Karyakarta & Sahayika Online Form 2027 (3,125 Posts)",
+    "organization": "WCD Madhya Pradesh",
+    "vacancies": "3,125",
+    "eligibility": "12th Pass (Female candidates only; post- & district-wise rules apply)",
+    "posts": "Anganwadi Karyakarta (Worker) & Sahayika (Helper) — Notice No. SAP-2/2026/6230",
+    "dates": [
+      {
+        "label": "Notification Date",
+        "value": "29 December 2026"
+      },
+      {
+        "label": "Start Date",
+        "value": "31 December 2026"
+      },
+      {
+        "label": "Last Date",
+        "value": "11 January 2027"
+      },
+      {
+        "label": "Correction Last Date",
+        "value": "13 January 2027"
+      }
     ],
-    "officialUrl": "",
-    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/latest-jobs/gurugram-court-recruitment-2027",
+    "notes": [
+      "3,125 district-wise vacancies for Anganwadi Worker (Karyakarta) and Helper (Sahayika) across Madhya Pradesh (female candidates only).",
+      "Application Fee: Rs 100 + 18% GST (Rs 118) for all categories.",
+      "Apply online and verify district-wise vacancies & final closing time directly on chayan.mponline.gov.in."
+    ],
+    "officialUrl": "https://chayan.mponline.gov.in/",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/latest-jobs/mp-anganwadi-karyakarta-and-sahayika-online-form-2027-3-125-posts",
     "tags": [
-      "LatestJob",
+      "JobOnlineForm",
+      "MPAnganwadi",
+      "MPJobs",
       "GovtJobs",
       "ExamDak"
     ]
   },
   {
+    "id": "dsssb-group-b-c-various-post-online-form-2027",
+    "tgMessageId": 228,
+    "publishedAt": "2026-12-31T11:19:23.000Z",
+    "category": "Latest Jobs",
+    "categorySlug": "job-form",
+    "status": "Upcoming (07 Jan)",
+    "title": "DSSSB Group B & C Various Post Online Form 2027 (1,994 Posts)",
+    "organization": "DSSSB",
+    "vacancies": "1,994",
+    "eligibility": "Post-wise (incl. Nursing, Teaching, Technical & Grade-III); Age 18–32 yrs (as on 05 Feb 2027)",
+    "posts": "Group B & C Various Posts — Advt. No. 07/2026 (incl. 1,355 Nursing Officer)",
+    "dates": [
+      {
+        "label": "Start Date",
+        "value": "07 January 2027"
+      },
+      {
+        "label": "Last Date",
+        "value": "05 February 2027 (11:59 PM)"
+      },
+      {
+        "label": "Fee Last Date",
+        "value": "05 February 2027"
+      },
+      {
+        "label": "Age Cut-off",
+        "value": "05 February 2027"
+      }
+    ],
+    "notes": [
+      "Advt. No. 07/2026 covers 1,994 Group B & C posts across Delhi govt departments: Nursing Officer (1,355), Statistical Assistant (140), Librarian (96), Assistant Teacher Nursery (93), Drawing Teacher (63), Assistant Electric Fitter (47), Assistant Grade-III (33), Music Teacher (23), Food Safety Officer (13) & more.",
+      "Application Fee: Rs 100 (General/OBC/EWS); Nil (SC/ST/PwBD/Female).",
+      "Download the official advertisement PDF (Advt. 07/2026) and check post-wise qualification on dsssb.delhi.gov.in before applying from 07 January 2027."
+    ],
+    "officialUrl": "https://dsssb.delhi.gov.in/",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/latest-jobs/dsssb-group-b-and-c-various-post-online-form-2027-1-994-posts",
+    "tags": [
+      "JobOnlineForm",
+      "DSSSB",
+      "DelhiJobs",
+      "NursingOfficer",
+      "ExamDak"
+    ]
+  },
+  {
+    "id": "gurugram-court-recruitment-2027",
+    "tgMessageId": 227,
+    "publishedAt": "2026-12-31T07:27:03.000Z",
+    "category": "Latest Jobs",
+    "categorySlug": "job-form",
+    "status": "Applications Open",
+    "title": "Gurugram District Court Recruitment 2027 (94 Posts)",
+    "organization": "Gurugram District Court",
+    "vacancies": "94",
+    "eligibility": "8th / 10th Pass (post-wise); No written exam (Walk-in Interview)",
+    "posts": "Process Server, Peon & Additional Peon (Offline Form)",
+    "dates": [
+      {
+        "label": "Notification Date",
+        "value": "26 December 2026"
+      },
+      {
+        "label": "Start Date",
+        "value": "28 December 2026"
+      },
+      {
+        "label": "Last Date (Offline)",
+        "value": "11 January 2027 (5:00 PM)"
+      },
+      {
+        "label": "Walk-in Interview",
+        "value": "17 – 23 January 2027"
+      }
+    ],
+    "notes": [
+      "Offline application by post to Office of District & Sessions Judge, Tower of Justice Building, Near Rajiv Chowk, Gurugram.",
+      "Interviews are scheduled alphabet-wise from 17 to 23 January 2027 (reporting 11:30 AM). Check official notice PDF on gurugram.dcourts.gov.in."
+    ],
+    "officialUrl": "https://gurugram.dcourts.gov.in/",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/latest-jobs/gurugram-court-recruitment-2027",
+    "tags": [
+      "JobOnlineForm",
+      "CourtJobs",
+      "8thPassJobs",
+      "10thPassJobs",
+      "ExamDak"
+    ]
+  },
+  {
     "id": "allahabad-hc-private-secretary-gr-i-stage-ii-admit-card-2026",
-    "tgMessageId": 229,
+    "tgMessageId": 226,
     "publishedAt": "2026-12-31T06:44:06.000Z",
     "category": "Admit Cards",
     "categorySlug": "admit-card",
     "status": "Released",
     "title": "Allahabad HC Private Secretary Gr-I Stage-II Admit Card 2026",
-    "organization": "",
+    "organization": "Allahabad High Court",
     "vacancies": "",
     "eligibility": "",
-    "posts": "",
+    "posts": "Private Secretary Grade-I (Advt. No. 01/PS Gr-I/2026)",
     "dates": [
       {
         "label": "Stage-II Exam Date",
@@ -42,138 +152,67 @@
       }
     ],
     "notes": [
-      "Verify official notification details and dates directly on allahabadhighcourt.in."
+      "High Court of Judicature at Allahabad has released Stage-II admit cards for Private Secretary Grade-I recruitment.",
+      "Download your admit card using Registration/Enrollment Number and Date of Birth via allahabadhighcourt.in."
     ],
     "officialUrl": "https://www.allahabadhighcourt.in/calendar/itemWiseList.jsp?group=7",
     "websiteUrl": "https://examdak-career-notice-hub.lovable.app/admit-card/allahabad-hc-private-secretary-gr-i-stage-ii-admit-card-2026",
     "tags": [
       "AdmitCard",
-      "GovtJobs",
-      "ExamDak"
-    ]
-  },
-  {
-    "id": "rrc-ser-apprentice-recruitment-2027",
-    "tgMessageId": 228,
-    "publishedAt": "2026-12-31T06:43:33.000Z",
-    "category": "Latest Jobs",
-    "categorySlug": "job-form",
-    "status": "Active",
-    "title": "RRC SER Apprentice Recruitment 2027",
-    "organization": "RRB",
-    "vacancies": "3565",
-    "eligibility": "",
-    "posts": "",
-    "dates": [],
-    "notes": [
-      "Verify official notification details and dates directly on rrbapply.gov.in."
-    ],
-    "officialUrl": "https://www.rrbapply.gov.in/",
-    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/latest-jobs/rrc-ser-apprentice-recruitment-2027",
-    "tags": [
-      "LatestJob",
-      "RRB",
-      "GovtJobs",
+      "AllahabadHC",
+      "HighCourtJobs",
       "ExamDak"
     ]
   },
   {
     "id": "cm-kamal-yojana-epic-number-update",
-    "tgMessageId": 227,
+    "tgMessageId": 225,
     "publishedAt": "2026-12-31T06:11:37.000Z",
     "category": "Exam Updates",
     "categorySlug": "exam-update",
-    "status": "Updated",
-    "title": "CM Kamal Yojana EPIC Number Update",
-    "organization": "",
+    "status": "Update Live",
+    "title": "UP CM Kamal Yojana — EPIC Number Update Facility Live",
+    "organization": "UP Govt",
     "vacancies": "",
-    "eligibility": "",
-    "posts": "",
+    "eligibility": "Beneficiaries awaiting pending installment due to missing/unverified EPIC number",
+    "posts": "Voter ID (EPIC) Number Update",
     "dates": [],
     "notes": [
-      "Verify official notification details and dates on the respective government portal."
+      "The official CM Kamal Yojana portal (cmkamal.up.gov.in) has enabled the online EPIC Number update option.",
+      "Submit and verify your valid EPIC number directly on the official government portal; avoid third-party websites."
     ],
-    "officialUrl": "",
+    "officialUrl": "https://cmkamal.up.gov.in/",
     "websiteUrl": "https://examdak-career-notice-hub.lovable.app/notifications/cm-kamal-yojana-epic-number-update",
     "tags": [
-      "ExamUpdate",
       "SarkariYojana",
-      "GovtJobs",
-      "ExamDak"
-    ]
-  },
-  {
-    "id": "jee-main-2027-session-1-admit-card",
-    "tgMessageId": 226,
-    "publishedAt": "2026-12-31T04:59:09.000Z",
-    "category": "Admit Cards",
-    "categorySlug": "admit-card",
-    "status": "Admit Card Update",
-    "title": "JEE Main 2027 Session 1 Admit Card",
-    "organization": "JEE Main",
-    "vacancies": "",
-    "eligibility": "",
-    "posts": "",
-    "dates": [],
-    "notes": [
-      "Check official notice for admit card release details.",
-      "Exam schedule notice has been announced."
-    ],
-    "officialUrl": "https://jeemain.nta.nic.in/",
-    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/admit-card/jee-main-2027-session-1-admit-card",
-    "tags": [
-      "AdmitCard",
-      "JEEMain",
-      "GovtJobs",
+      "UPGovt",
+      "CMKamalYojana",
       "ExamDak"
     ]
   },
   {
     "id": "bihar-ev-subsidy-online-apply-2027",
-    "tgMessageId": 225,
+    "tgMessageId": 224,
     "publishedAt": "2026-12-31T04:21:45.000Z",
     "category": "Exam Updates",
     "categorySlug": "exam-update",
-    "status": "Updated",
-    "title": "Bihar EV Subsidy Online Apply 2027",
-    "organization": "",
+    "status": "Applications Open",
+    "title": "Bihar Electric Vehicle (EV) Subsidy Online Apply 2027 (Up to Rs 1 Lakh)",
+    "organization": "Transport Dept, Bihar",
     "vacancies": "",
-    "eligibility": "",
-    "posts": "",
+    "eligibility": "Eligible Bihar residents purchasing notified electric vehicles",
+    "posts": "Bihar EV Subsidy Scheme (2W / Commercial 3W / 4W)",
     "dates": [],
     "notes": [
-      "Verify official notification details and dates on the respective government portal."
+      "Subsidy slabs: Two-wheeler Rs 10,000–Rs 12,000 per vehicle; Commercial Three-wheeler Rs 50,000–Rs 80,000; Four-wheeler up to Rs 1 lakh (for eligible women applicants).",
+      "Verify eligibility conditions, required documents, and apply directly on the official Bihar EV portal (cmbest.bihar.gov.in)."
     ],
-    "officialUrl": "",
+    "officialUrl": "https://cmbest.bihar.gov.in/EVBihar/",
     "websiteUrl": "https://examdak-career-notice-hub.lovable.app/notifications/bihar-ev-subsidy-online-apply-2027",
     "tags": [
-      "ExamUpdate",
       "SarkariYojana",
-      "GovtJobs",
-      "ExamDak"
-    ]
-  },
-  {
-    "id": "bihar-deled-admission-form-2027-29",
-    "tgMessageId": 224,
-    "publishedAt": "2026-12-31T03:49:02.000Z",
-    "category": "Latest Jobs",
-    "categorySlug": "job-form",
-    "status": "Last Date Today",
-    "title": "Bihar DElEd Admission Form 2027-29",
-    "organization": "",
-    "vacancies": "",
-    "eligibility": "",
-    "posts": "",
-    "dates": [],
-    "notes": [
-      "Closing soon — verify the final deadline on the official portal."
-    ],
-    "officialUrl": "https://www.bsebdeled.com/",
-    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/latest-jobs/bihar-deled-admission-form-2027-29",
-    "tags": [
-      "LatestJob",
-      "GovtJobs",
+      "Bihar",
+      "EVSubsidy",
       "ExamDak"
     ]
   },
@@ -183,27 +222,37 @@
     "publishedAt": "2026-12-30T15:18:57.000Z",
     "category": "Admit Cards",
     "categorySlug": "admit-card",
-    "status": "Released",
-    "title": "NTA JEE Mains Session I Exam City Details 2027",
-    "organization": "JEE Main",
+    "status": "Exam City Out",
+    "title": "NTA JEE Main 2027 Session-I Exam City Details Out",
+    "organization": "NTA",
     "vacancies": "",
     "eligibility": "",
-    "posts": "",
+    "posts": "JEE Main 2027 (Session 1 — January Exam)",
     "dates": [
       {
-        "label": "Exam Date",
+        "label": "Exam City Slip Date",
+        "value": "30 December 2026"
+      },
+      {
+        "label": "Exam Dates",
         "value": "20, 21, 22, 23, 24 & 28 January 2027"
+      },
+      {
+        "label": "Admit Card",
+        "value": "Before Exam (To be released)"
       }
     ],
     "notes": [
-      "Verify official notification details and dates directly on jeemain.nta.nic.in."
+      "NTA has released the Advance Exam City Intimation Slip for JEE Main 2027 Session-I (B.E./B.Tech & B.Arch).",
+      "Download your Exam City Slip using Application Number and Date of Birth on jeemain.nta.nic.in. Admit card will follow before the exam."
     ],
     "officialUrl": "https://jeemain.nta.nic.in/",
     "websiteUrl": "https://examdak-career-notice-hub.lovable.app/admit-card/nta-jee-mains-session-i-exam-city-details-2027",
     "tags": [
       "AdmitCard",
       "JEEMain",
-      "GovtJobs",
+      "NTA",
+      "ExamUpdate",
       "ExamDak"
     ]
   },
@@ -213,21 +262,32 @@
     "publishedAt": "2026-12-30T14:54:47.000Z",
     "category": "Results",
     "categorySlug": "result",
-    "status": "Released",
+    "status": "Result Out",
     "title": "UPSSSC PET Result 2026",
     "organization": "UPSSSC",
     "vacancies": "",
     "eligibility": "",
-    "posts": "",
-    "dates": [],
+    "posts": "Preliminary Eligibility Test (Advt. No. 16-Exam/2026)",
+    "dates": [
+      {
+        "label": "Exam Dates",
+        "value": "25, 30 October & 01 November 2026"
+      },
+      {
+        "label": "Result Date",
+        "value": "30 December 2026"
+      }
+    ],
     "notes": [
-      "Verify official notification details and dates directly on upsssc.gov.in."
+      "UPSSSC has declared the PET 2026 result on its official portal (result link active).",
+      "Check your score/result using Registration Number, Date of Birth, Gender & Verification Code on upsssc.gov.in."
     ],
     "officialUrl": "https://upsssc.gov.in/ResultsDire.aspx",
     "websiteUrl": "https://examdak-career-notice-hub.lovable.app/results/upsssc-pet-result-2026",
     "tags": [
       "Result",
       "UPSSSC",
+      "UPPET",
       "GovtJobs",
       "ExamDak"
     ]

@@ -1,10 +1,10 @@
 {
-  "sarkariExamLastId": 12760,
-  "onlineUpdateLastId": 16681,
+  "sarkariExamLastId": 12762,
+  "onlineUpdateLastId": 16687,
   "nextFallbackTgMessageId": 231,
-  "lastRunAt": "2026-12-31T08:18:04.008Z",
-  "lastSyncedAt": "2026-12-31T08:18:04.008Z",
-  "totalSynced": 16,
+  "lastRunAt": "2026-12-31T11:56:25.556Z",
+  "lastSyncedAt": "2026-12-31T11:56:25.556Z",
+  "totalSynced": 18,
   "seenSourceIds": [
     "SarkariExam_info/12743",
     "SarkariExam_info/12749",
@@ -30,7 +30,21 @@
     "onlineupdatestn/16679",
     "onlineupdatestn/16680",
     "SarkariExam_info/12759",
-    "onlineupdatestn/16681"
+    "onlineupdatestn/16681",
+    "SarkariExam_info/12756",
+    "SarkariExam_info/12757",
+    "SarkariExam_info/12758",
+    "SarkariExam_info/12760",
+    "SarkariExam_info/12761",
+    "SarkariExam_info/12762",
+    "onlineupdatestn/16675",
+    "onlineupdatestn/16678",
+    "onlineupdatestn/16682",
+    "onlineupdatestn/16683",
+    "onlineupdatestn/16684",
+    "onlineupdatestn/16685",
+    "onlineupdatestn/16686",
+    "onlineupdatestn/16687"
   ],
   "seenKeys": [
     "job-form::adhikari-rajbhasha-sbi-sco",
@@ -292,6 +306,9 @@
     "exam-update::cm-epic-kamal-number-yojana",
     "job-form::apprentice-rrc-ser",
     "admit-card::admit-allahabad-gr-hc-ii-private-secretary-stage",
-    "job-form::court-gurugram"
+    "job-form::court-gurugram",
+    "job-form::dsssb-group-b-c-07-2026",
+    "job-form::mp-anganwadi-karyakarta-sahayika-2027",
+    "job-form::dsssb-nursing-officer"
   ]
 }
