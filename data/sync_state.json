@@ -1,10 +1,10 @@
 {
-  "sarkariExamLastId": 12765,
+  "sarkariExamLastId": 12766,
   "onlineUpdateLastId": 16687,
-  "nextFallbackTgMessageId": 232,
-  "lastRunAt": "2026-12-31T16:37:47.283Z",
-  "lastSyncedAt": "2026-12-31T16:37:47.283Z",
-  "totalSynced": 19,
+  "nextFallbackTgMessageId": 233,
+  "lastRunAt": "2026-12-31T22:19:00.645Z",
+  "lastSyncedAt": "2026-12-31T22:19:00.645Z",
+  "totalSynced": 20,
   "seenSourceIds": [
     "SarkariExam_info/12743",
     "SarkariExam_info/12749",
@@ -45,7 +45,8 @@
     "onlineupdatestn/16685",
     "onlineupdatestn/16686",
     "onlineupdatestn/16687",
-    "SarkariExam_info/12764"
+    "SarkariExam_info/12764",
+    "SarkariExam_info/12766"
   ],
   "seenKeys": [
     "job-form::adhikari-rajbhasha-sbi-sco",
@@ -317,6 +318,7 @@
     "exam-update::cm-epic-facility-kamal-number-up-yojana",
     "exam-update::1-bihar-electric-ev-lakh-rs-subsidy-up-vehicle",
     "admit-card::city-details-jee-main-nta-session",
-    "result::bank-baroda-lbo-result"
+    "result::bank-baroda-lbo-result",
+    "exam-update::happy-year"
   ]
 }

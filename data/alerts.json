@@ -1,5 +1,29 @@
 [
   {
+    "id": "happy-new-year-2027",
+    "tgMessageId": 232,
+    "publishedAt": "2026-12-31T18:36:15.000Z",
+    "category": "Exam Updates",
+    "categorySlug": "exam-update",
+    "status": "Updated",
+    "title": "Happy New Year 2027",
+    "organization": "",
+    "vacancies": "",
+    "eligibility": "",
+    "posts": "",
+    "dates": [],
+    "notes": [
+      "Verify official notification details and dates on the respective government portal."
+    ],
+    "officialUrl": "",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/notifications/happy-new-year-2027",
+    "tags": [
+      "ExamUpdate",
+      "GovtJobs",
+      "ExamDak"
+    ]
+  },
+  {
     "id": "bank-of-baroda-lbo-result-2026",
     "tgMessageId": 231,
     "publishedAt": "2026-12-31T12:30:28.000Z",
