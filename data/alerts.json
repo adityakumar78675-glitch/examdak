@@ -1,5 +1,183 @@
 [
   {
+    "id": "gurugram-court-recruitment-2027",
+    "tgMessageId": 230,
+    "publishedAt": "2026-12-31T07:27:03.000Z",
+    "category": "Latest Jobs",
+    "categorySlug": "job-form",
+    "status": "Active",
+    "title": "Gurugram Court Recruitment 2027",
+    "organization": "",
+    "vacancies": "",
+    "eligibility": "",
+    "posts": "",
+    "dates": [],
+    "notes": [
+      "Verify official notification details and dates on the respective government portal."
+    ],
+    "officialUrl": "",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/latest-jobs/gurugram-court-recruitment-2027",
+    "tags": [
+      "LatestJob",
+      "GovtJobs",
+      "ExamDak"
+    ]
+  },
+  {
+    "id": "allahabad-hc-private-secretary-gr-i-stage-ii-admit-card-2026",
+    "tgMessageId": 229,
+    "publishedAt": "2026-12-31T06:44:06.000Z",
+    "category": "Admit Cards",
+    "categorySlug": "admit-card",
+    "status": "Released",
+    "title": "Allahabad HC Private Secretary Gr-I Stage-II Admit Card 2026",
+    "organization": "",
+    "vacancies": "",
+    "eligibility": "",
+    "posts": "",
+    "dates": [
+      {
+        "label": "Stage-II Exam Date",
+        "value": "03 January 2027"
+      }
+    ],
+    "notes": [
+      "Verify official notification details and dates directly on allahabadhighcourt.in."
+    ],
+    "officialUrl": "https://www.allahabadhighcourt.in/calendar/itemWiseList.jsp?group=7",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/admit-card/allahabad-hc-private-secretary-gr-i-stage-ii-admit-card-2026",
+    "tags": [
+      "AdmitCard",
+      "GovtJobs",
+      "ExamDak"
+    ]
+  },
+  {
+    "id": "rrc-ser-apprentice-recruitment-2027",
+    "tgMessageId": 228,
+    "publishedAt": "2026-12-31T06:43:33.000Z",
+    "category": "Latest Jobs",
+    "categorySlug": "job-form",
+    "status": "Active",
+    "title": "RRC SER Apprentice Recruitment 2027",
+    "organization": "RRB",
+    "vacancies": "3565",
+    "eligibility": "",
+    "posts": "",
+    "dates": [],
+    "notes": [
+      "Verify official notification details and dates directly on rrbapply.gov.in."
+    ],
+    "officialUrl": "https://www.rrbapply.gov.in/",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/latest-jobs/rrc-ser-apprentice-recruitment-2027",
+    "tags": [
+      "LatestJob",
+      "RRB",
+      "GovtJobs",
+      "ExamDak"
+    ]
+  },
+  {
+    "id": "cm-kamal-yojana-epic-number-update",
+    "tgMessageId": 227,
+    "publishedAt": "2026-12-31T06:11:37.000Z",
+    "category": "Exam Updates",
+    "categorySlug": "exam-update",
+    "status": "Updated",
+    "title": "CM Kamal Yojana EPIC Number Update",
+    "organization": "",
+    "vacancies": "",
+    "eligibility": "",
+    "posts": "",
+    "dates": [],
+    "notes": [
+      "Verify official notification details and dates on the respective government portal."
+    ],
+    "officialUrl": "",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/notifications/cm-kamal-yojana-epic-number-update",
+    "tags": [
+      "ExamUpdate",
+      "SarkariYojana",
+      "GovtJobs",
+      "ExamDak"
+    ]
+  },
+  {
+    "id": "jee-main-2027-session-1-admit-card",
+    "tgMessageId": 226,
+    "publishedAt": "2026-12-31T04:59:09.000Z",
+    "category": "Admit Cards",
+    "categorySlug": "admit-card",
+    "status": "Admit Card Update",
+    "title": "JEE Main 2027 Session 1 Admit Card",
+    "organization": "JEE Main",
+    "vacancies": "",
+    "eligibility": "",
+    "posts": "",
+    "dates": [],
+    "notes": [
+      "Check official notice for admit card release details.",
+      "Exam schedule notice has been announced."
+    ],
+    "officialUrl": "https://jeemain.nta.nic.in/",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/admit-card/jee-main-2027-session-1-admit-card",
+    "tags": [
+      "AdmitCard",
+      "JEEMain",
+      "GovtJobs",
+      "ExamDak"
+    ]
+  },
+  {
+    "id": "bihar-ev-subsidy-online-apply-2027",
+    "tgMessageId": 225,
+    "publishedAt": "2026-12-31T04:21:45.000Z",
+    "category": "Exam Updates",
+    "categorySlug": "exam-update",
+    "status": "Updated",
+    "title": "Bihar EV Subsidy Online Apply 2027",
+    "organization": "",
+    "vacancies": "",
+    "eligibility": "",
+    "posts": "",
+    "dates": [],
+    "notes": [
+      "Verify official notification details and dates on the respective government portal."
+    ],
+    "officialUrl": "",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/notifications/bihar-ev-subsidy-online-apply-2027",
+    "tags": [
+      "ExamUpdate",
+      "SarkariYojana",
+      "GovtJobs",
+      "ExamDak"
+    ]
+  },
+  {
+    "id": "bihar-deled-admission-form-2027-29",
+    "tgMessageId": 224,
+    "publishedAt": "2026-12-31T03:49:02.000Z",
+    "category": "Latest Jobs",
+    "categorySlug": "job-form",
+    "status": "Last Date Today",
+    "title": "Bihar DElEd Admission Form 2027-29",
+    "organization": "",
+    "vacancies": "",
+    "eligibility": "",
+    "posts": "",
+    "dates": [],
+    "notes": [
+      "Closing soon — verify the final deadline on the official portal."
+    ],
+    "officialUrl": "https://www.bsebdeled.com/",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/latest-jobs/bihar-deled-admission-form-2027-29",
+    "tags": [
+      "LatestJob",
+      "GovtJobs",
+      "ExamDak"
+    ]
+  },
+  {
     "id": "nta-jee-mains-session-i-exam-city-details-2027",
     "tgMessageId": 223,
     "publishedAt": "2026-12-30T15:18:57.000Z",

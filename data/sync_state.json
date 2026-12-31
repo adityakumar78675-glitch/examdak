@@ -1,10 +1,10 @@
 {
-  "sarkariExamLastId": 12755,
-  "onlineUpdateLastId": 16673,
-  "nextFallbackTgMessageId": 224,
-  "lastRunAt": "2026-12-30T20:22:20.855Z",
-  "lastSyncedAt": "2026-12-30T20:22:20.855Z",
-  "totalSynced": 9,
+  "sarkariExamLastId": 12760,
+  "onlineUpdateLastId": 16681,
+  "nextFallbackTgMessageId": 231,
+  "lastRunAt": "2026-12-31T08:18:04.008Z",
+  "lastSyncedAt": "2026-12-31T08:18:04.008Z",
+  "totalSynced": 16,
   "seenSourceIds": [
     "SarkariExam_info/12743",
     "SarkariExam_info/12749",
@@ -23,7 +23,14 @@
     "onlineupdatestn/16669",
     "onlineupdatestn/16671",
     "SarkariExam_info/12754",
-    "SarkariExam_info/12755"
+    "SarkariExam_info/12755",
+    "onlineupdatestn/16674",
+    "onlineupdatestn/16676",
+    "onlineupdatestn/16677",
+    "onlineupdatestn/16679",
+    "onlineupdatestn/16680",
+    "SarkariExam_info/12759",
+    "onlineupdatestn/16681"
   ],
   "seenKeys": [
     "job-form::adhikari-rajbhasha-sbi-sco",
@@ -278,6 +285,13 @@
     "result::graduate-ntpc-result-rrb",
     "exam-update::bihar-calendar-gad-government-holiday",
     "result::pet-result-upsssc",
-    "admit-card::city-details-jee-mains-nta-session"
+    "admit-card::city-details-jee-mains-nta-session",
+    "job-form::29-admission-bihar-deled",
+    "exam-update::bihar-ev-subsidy",
+    "admit-card::1-admit-jee-main-session",
+    "exam-update::cm-epic-kamal-number-yojana",
+    "job-form::apprentice-rrc-ser",
+    "admit-card::admit-allahabad-gr-hc-ii-private-secretary-stage",
+    "job-form::court-gurugram"
   ]
 }
