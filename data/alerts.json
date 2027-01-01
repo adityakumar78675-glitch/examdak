@@ -1,158 +1,378 @@
 [
   {
+    "id": "ssc-jht-paper-2-revised-exam-date-2027",
+    "tgMessageId": 240,
+    "publishedAt": "2027-01-01T12:55:10.000Z",
+    "category": "Exam Updates",
+    "categorySlug": "exam-update",
+    "status": "Date Revised",
+    "title": "SSC Combined Hindi Translators (JHT) Paper-II Revised Exam Date 2027",
+    "organization": "SSC",
+    "vacancies": "",
+    "eligibility": "2,488 Paper-I qualified candidates",
+    "posts": "Combined Hindi Translators (CHTE / JHT) 2026 — Paper-II (Descriptive)",
+    "dates": [
+      {
+        "label": "Earlier Exam Date",
+        "value": "20 January 2027"
+      },
+      {
+        "label": "Revised Exam Date",
+        "value": "24 January 2027"
+      }
+    ],
+    "notes": [
+      "Official SSC corrigendum revised the Paper-II (Descriptive) exam date from 20 January 2027 to 24 January 2027.",
+      "2,488 Paper-I qualified candidates are eligible to appear. Check ssc.gov.in for updated admit card & instructions."
+    ],
+    "officialUrl": "https://ssc.gov.in/",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/notifications/ssc-combined-hindi-translators-jht-paper-ii-revised-exam-date-2027",
+    "tags": [
+      "ExamUpdate",
+      "SSCJHT",
+      "SSC",
+      "DateRevised",
+      "ExamDak"
+    ]
+  },
+  {
+    "id": "ssc-stenographer-grade-c-d-skill-test-date-2026",
+    "tgMessageId": 239,
+    "publishedAt": "2027-01-01T12:47:36.000Z",
+    "category": "Exam Updates",
+    "categorySlug": "exam-update",
+    "status": "Exam Date Out",
+    "title": "SSC Stenographer Grade C & D Skill Test Date 2026 (28–29 Jan 2027)",
+    "organization": "SSC",
+    "vacancies": "",
+    "eligibility": "CBT qualified candidates (5,744 Grade C & 18,666 Grade D)",
+    "posts": "Stenographer Grade 'C' & 'D' — Stenography Skill Test (2026 Cycle)",
+    "dates": [
+      {
+        "label": "CBT Result Date",
+        "value": "23 December 2026"
+      },
+      {
+        "label": "Skill Test Date",
+        "value": "28 & 29 January 2027"
+      }
+    ],
+    "notes": [
+      "SSC has scheduled the Stenographer Grade 'C' & 'D' Skill Test on 28 and 29 January 2027.",
+      "5,744 candidates qualified for Grade 'C' and 18,666 for Grade 'D' in the CBE result declared on 23 December 2026.",
+      "Check ssc.gov.in and your regional SSC website for city intimation slips and admit cards."
+    ],
+    "officialUrl": "https://ssc.gov.in/",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/notifications/ssc-stenographer-grade-c-and-d-skill-test-date-2026-28-29-jan-2027",
+    "tags": [
+      "ExamUpdate",
+      "SSCStenographer",
+      "SSC",
+      "SkillTest",
+      "ExamDak"
+    ]
+  },
+  {
     "id": "pm-kisan-25th-installment-2027",
-    "tgMessageId": 236,
+    "tgMessageId": 238,
     "publishedAt": "2027-01-01T10:43:02.000Z",
     "category": "Exam Updates",
     "categorySlug": "exam-update",
-    "status": "Updated",
-    "title": "PM Kisan 25th Installment 2027",
-    "organization": "",
+    "status": "Awaiting Official Date",
+    "title": "PM Kisan 25th Installment 2027 — Official Status & e-KYC Checklist",
+    "organization": "PM-KISAN (Ministry of Agriculture)",
     "vacancies": "",
-    "eligibility": "",
-    "posts": "",
-    "dates": [],
-    "notes": [
-      "Verify official notification details and dates on the respective government portal."
+    "eligibility": "Registered PM-KISAN beneficiaries with verified e-KYC, land seeding & Aadhaar-DBT",
+    "posts": "25th Installment (Rs 2,000 Tranche — Expected Feb–Mar 2027)",
+    "dates": [
+      {
+        "label": "24th Installment Released",
+        "value": "30 October 2026"
+      },
+      {
+        "label": "25th Installment",
+        "value": "Official date NOT yet announced (expected Feb–Mar 2027)"
+      }
     ],
-    "officialUrl": "",
+    "notes": [
+      "As of 01 January 2027, the Government of India has NOT officially announced the release date for the 25th PM-Kisan installment.",
+      "To avoid payment delays, ensure mandatory e-KYC, land record seeding, and Aadhaar-seeded NPCI bank mapping are active.",
+      "Track beneficiary status only under 'Know Your Status' on pmkisan.gov.in."
+    ],
+    "officialUrl": "https://pmkisan.gov.in/",
     "websiteUrl": "https://examdak-career-notice-hub.lovable.app/notifications/pm-kisan-25th-installment-2027",
     "tags": [
-      "ExamUpdate",
-      "GovtJobs",
+      "SarkariYojana",
+      "PMKisan",
+      "FarmerUpdate",
       "ExamDak"
     ]
   },
   {
     "id": "ap-high-court-vacancy-2027",
-    "tgMessageId": 235,
+    "tgMessageId": 237,
     "publishedAt": "2027-01-01T08:20:09.000Z",
     "category": "Latest Jobs",
     "categorySlug": "job-form",
-    "status": "Active",
-    "title": "AP High Court Vacancy 2027",
-    "organization": "",
-    "vacancies": "2060",
-    "eligibility": "",
-    "posts": "",
-    "dates": [],
-    "notes": [
-      "Stenographer",
-      "Junior Assistant",
-      "Typist"
+    "status": "Upcoming (18 Jan)",
+    "title": "AP High Court Recruitment 2027 (2,060 District Judiciary Posts)",
+    "organization": "High Court of Andhra Pradesh",
+    "vacancies": "2,060",
+    "eligibility": "7th Pass to Graduation (post-wise); Age 18–44 yrs as on 01 Jul 2026 (relaxations per AP rules)",
+    "posts": "Notification Nos. 01/2026-RC to 10/2026-RC (10 Judicial Ministerial & Subordinate Cadres)",
+    "dates": [
+      {
+        "label": "Start Date",
+        "value": "18 January 2027"
+      },
+      {
+        "label": "Last Date",
+        "value": "08 February 2027 (11:59 PM)"
+      },
+      {
+        "label": "Contractual Window",
+        "value": "15 – 26 February 2027"
+      }
     ],
-    "officialUrl": "",
+    "notes": [
+      "Post-wise breakdown (2,060 total): Office Subordinate (1,063), Junior Assistant (292), Process Server (213), Typist (136), Stenographer Gr-III (113), Field Assistant (85), Examiner (75), Copyist (54), Driver LV (19), Record Assistant (10).",
+      "Selection via 80-mark / 90-minute CBT (minimum qualifying: OC/EWS 40%, BC 35%, SC/ST/PwBD 30%) + skill/driving test where applicable.",
+      "Complete One Time Profile Registration (OTPR) on aphc.gov.in and verify post-wise fee rules before applying from 18 January 2027."
+    ],
+    "officialUrl": "https://aphc.gov.in/",
     "websiteUrl": "https://examdak-career-notice-hub.lovable.app/latest-jobs/ap-high-court-vacancy-2027",
     "tags": [
-      "LatestJob",
+      "JobOnlineForm",
+      "APHighCourt",
+      "CourtJobs",
       "GovtJobs",
       "ExamDak"
     ]
   },
   {
     "id": "indian-airforce-01-2028-recruitment-2027",
-    "tgMessageId": 234,
+    "tgMessageId": 236,
     "publishedAt": "2027-01-01T07:40:07.000Z",
     "category": "Latest Jobs",
     "categorySlug": "job-form",
-    "status": "Active",
-    "title": "Indian Airforce 01/2028 Recruitment 2027",
-    "organization": "Indian Air Force",
+    "status": "Upcoming (12 Jan)",
+    "title": "Indian Air Force Agniveervayu Intake 01/2028 Online Form 2027",
+    "organization": "Indian Air Force (CASB)",
     "vacancies": "",
-    "eligibility": "",
-    "posts": "Agniveer Vayu Intake | Airforce Group-Y / Medical Assistant Airmen",
+    "eligibility": "10+2 (Maths, Physics, English) or 3-yr Engg Diploma / 2-yr Vocational; DOB 01 Jan 2006 – 01 Jul 2010 (max 22 yrs at enrolment)",
+    "posts": "Agniveervayu Intake 01/2028 | Group-Y / Medical Assistant Airmen",
     "dates": [
       {
         "label": "Start Date",
-        "value": "12 January 2027"
+        "value": "12 January 2027 (11:00 AM)"
       },
       {
         "label": "Last Date",
-        "value": "01 February 2027"
+        "value": "01 February 2027 (11:00 PM)"
+      },
+      {
+        "label": "Online Exam Date",
+        "value": "27 – 30 March 2027"
       }
     ],
     "notes": [
-      "Verify official notification details and dates directly on afcat.cdac.in."
+      "Unmarried Indian male and female candidates born between 01 January 2006 and 01 July 2010 (inclusive) are eligible.",
+      "Examination Fee: Rs 550 + GST (online via Card / Net Banking / UPI).",
+      "Apply strictly through the official CASB / EdCIL portal at iafrecruitment.edcil.co.in once registration opens on 12 January 2027."
     ],
-    "officialUrl": "https://afcat.cdac.in/",
+    "officialUrl": "https://iafrecruitment.edcil.co.in/",
     "websiteUrl": "https://examdak-career-notice-hub.lovable.app/latest-jobs/indian-airforce-01-2028-recruitment-2027",
     "tags": [
-      "LatestJob",
+      "JobOnlineForm",
       "IndianAirForce",
-      "GovtJobs",
+      "AgniveerVayu",
+      "DefenceJobs",
       "ExamDak"
     ]
   },
   {
     "id": "sahara-refund-portal-2027",
-    "tgMessageId": 233,
+    "tgMessageId": 235,
     "publishedAt": "2027-01-01T06:35:24.000Z",
     "category": "Exam Updates",
     "categorySlug": "exam-update",
-    "status": "Updated",
-    "title": "Sahara Refund Portal 2027",
-    "organization": "",
+    "status": "Update Live",
+    "title": "CRCS Sahara Refund Portal 2027 — Deadline Extended to 31 Dec 2027",
+    "organization": "CRCS (Ministry of Cooperation)",
     "vacancies": "",
-    "eligibility": "",
-    "posts": "",
-    "dates": [],
-    "notes": [
-      "Verify official notification details and dates on the respective government portal."
+    "eligibility": "Genuine depositors of the 4 eligible Sahara Cooperative Societies",
+    "posts": "Depositor Claim Filing & Deficiency Resubmission",
+    "dates": [
+      {
+        "label": "Extended Refund Deadline",
+        "value": "31 December 2027"
+      }
     ],
-    "officialUrl": "",
+    "notes": [
+      "Supreme Court extended the refund completion deadline to 31 December 2027 and approved an additional Rs 5,000 crore tranche from the Sahara-SEBI Refund Account.",
+      "Eligible societies: Sahara Credit Cooperative, Saharayan Universal, Humara India Credit & Stars Multipurpose Cooperative.",
+      "No cap on aggregate claim amount; keep Aadhaar-seeded mobile & bank account active. Fix deficient claims via https://mocresubmit.crcs.gov.in/"
+    ],
+    "officialUrl": "https://mocrefund.crcs.gov.in/",
     "websiteUrl": "https://examdak-career-notice-hub.lovable.app/notifications/sahara-refund-portal-2027",
     "tags": [
+      "SarkariYojana",
+      "SaharaRefund",
+      "CRCS",
+      "ExamDak"
+    ]
+  },
+  {
+    "id": "railway-rrb-annual-recruitment-calendar-2027",
+    "tgMessageId": 234,
+    "publishedAt": "2027-01-01T02:33:00.000Z",
+    "category": "Exam Updates",
+    "categorySlug": "exam-update",
+    "status": "Calendar Released",
+    "title": "Railway RRB Annual Recruitment Calendar 2027 (Notice 2026/E(RRB)/25/32)",
+    "organization": "Ministry of Railways (RRB)",
+    "vacancies": "",
+    "eligibility": "Varies by CEN (ALP, JE, NTPC, Tech, SSE, Group D & more)",
+    "posts": "Quarter-Wise Draft CEN Proposal Schedule for 2027",
+    "dates": [
+      {
+        "label": "Q1 (Jan–Mar 2027)",
+        "value": "ALP, JE / DMS / CMA (Draft CEN Target: Mar 2027)"
+      },
+      {
+        "label": "Q2 (Apr–Jun 2027)",
+        "value": "Section Controller, SSE, Technicians, Station Master"
+      },
+      {
+        "label": "Q3 (Jul–Sep 2027)",
+        "value": "NTPC Graduate, NTPC UG, Paramedical"
+      },
+      {
+        "label": "Q4 (Oct–Dec 2027)",
+        "value": "Ministerial & Isolated, Group D (Level-1)"
+      }
+    ],
+    "notes": [
+      "Railway Board issued the 2027 annual roadmap for vacancy assessment and Draft CEN proposals across all major railway cadres.",
+      "Official vacancy counts and application windows will be notified separately in each CEN on official RRB portals."
+    ],
+    "officialUrl": "https://www.rrbcdg.gov.in/",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/notifications/railway-rrb-annual-recruitment-calendar-2027-notice-2026-e-rrb-25-32",
+    "tags": [
       "ExamUpdate",
+      "RRBCalendar2027",
+      "RailwayJobs",
       "GovtJobs",
       "ExamDak"
     ]
   },
   {
-    "id": "happy-new-year-2027",
-    "tgMessageId": 232,
-    "publishedAt": "2026-12-31T18:36:15.000Z",
+    "id": "rrb-ntpc-graduate-level-cbt-2-exam-date-2026",
+    "tgMessageId": 233,
+    "publishedAt": "2026-12-31T12:34:33.000Z",
     "category": "Exam Updates",
     "categorySlug": "exam-update",
-    "status": "Updated",
-    "title": "Happy New Year 2027",
-    "organization": "",
+    "status": "Tentative Schedule Out",
+    "title": "RRB NTPC Graduate Level CBT-II Exam Date 2026 (April 2027 Tentative)",
+    "organization": "RRB",
     "vacancies": "",
-    "eligibility": "",
-    "posts": "",
-    "dates": [],
-    "notes": [
-      "Verify official notification details and dates on the respective government portal."
+    "eligibility": "CBT-I appeared candidates under CEN No. 06/2026",
+    "posts": "NTPC Graduate Level (CEN No. 06/2026) — 2nd Stage CBT (CBT-II)",
+    "dates": [
+      {
+        "label": "Notice Date",
+        "value": "31 December 2026"
+      },
+      {
+        "label": "CBT-II Exam Date",
+        "value": "Last Week of April 2027 (Tentative)"
+      }
     ],
-    "officialUrl": "",
-    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/notifications/happy-new-year-2027",
+    "notes": [
+      "RRBs issued an indicative notice scheduling NTPC Graduate Level (CEN 06/2026) CBT-II tentatively for the last week of April 2027.",
+      "CBT-I was conducted in December 2026. Exact CBT-II dates, exam city slips & e-call letters will be released on official regional RRB websites."
+    ],
+    "officialUrl": "https://www.rrbcdg.gov.in/",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/notifications/rrb-ntpc-graduate-level-cbt-ii-exam-date-2026-april-2027-tentative",
     "tags": [
       "ExamUpdate",
+      "RRBNTPC",
+      "RailwayJobs",
       "GovtJobs",
       "ExamDak"
     ]
   },
   {
     "id": "bank-of-baroda-lbo-result-2026",
-    "tgMessageId": 231,
+    "tgMessageId": 232,
     "publishedAt": "2026-12-31T12:30:28.000Z",
     "category": "Results",
     "categorySlug": "result",
-    "status": "Released",
-    "title": "Bank Of Baroda LBO Result 2026",
-    "organization": "",
+    "status": "Result Out",
+    "title": "Bank of Baroda (BOB) Local Bank Officer (LBO) Result 2026 Out",
+    "organization": "Bank of Baroda",
     "vacancies": "",
-    "eligibility": "",
-    "posts": "",
-    "dates": [],
-    "notes": [
-      "Verify official notification details and dates on the respective government portal."
+    "eligibility": "3,293 candidates shortlisted in Online Exam",
+    "posts": "Local Bank Officer (LBO) — Advt. No. BOB/HRM/REC/ADVT/2026/16",
+    "dates": [
+      {
+        "label": "Online Exam Date",
+        "value": "03 October 2026"
+      },
+      {
+        "label": "Result Date",
+        "value": "31 December 2026"
+      }
     ],
-    "officialUrl": "",
+    "notes": [
+      "Bank of Baroda has declared the LBO online examination result PDF merit list with 3,293 shortlisted candidates.",
+      "Shortlisted candidates advance to subsequent stages (Local Language Proficiency Test, Psychometric Test / Interview as applicable).",
+      "Download the official result PDF under Careers -> Current Opportunities on bankofbaroda.bank.in."
+    ],
+    "officialUrl": "https://www.bankofbaroda.bank.in/career/current-opportunities",
     "websiteUrl": "https://examdak-career-notice-hub.lovable.app/results/bank-of-baroda-lbo-result-2026",
     "tags": [
       "Result",
+      "BankOfBaroda",
+      "BOBLBO",
       "BankJobs",
-      "GovtJobs",
+      "ExamDak"
+    ]
+  },
+  {
+    "id": "nta-csir-ugc-net-december-2026-answer-key",
+    "tgMessageId": 231,
+    "publishedAt": "2026-12-31T12:22:39.000Z",
+    "category": "Answer Keys",
+    "categorySlug": "answer-key",
+    "status": "Answer Key Out",
+    "title": "NTA CSIR UGC NET December 2026 Provisional Answer Key Out",
+    "organization": "NTA",
+    "vacancies": "",
+    "eligibility": "Candidates who appeared in Joint CSIR-UGC NET December 2026",
+    "posts": "Joint CSIR-UGC NET December 2026 (Provisional Answer Key & Response Sheet)",
+    "dates": [
+      {
+        "label": "Release Date",
+        "value": "31 December 2026"
+      },
+      {
+        "label": "Challenge Last Date",
+        "value": "03 January 2027 (11:50 PM)"
+      }
+    ],
+    "notes": [
+      "Provisional answer keys, question papers and recorded response sheets are live on csirnet.nta.nic.in.",
+      "Objection / challenge fee: Rs 200 per question (non-refundable) with supporting PDF up to 500 KB.",
+      "Log in using Application Number and Password / DOB to view responses and submit challenges before 03 January 2027."
+    ],
+    "officialUrl": "https://csirnet.nta.nic.in/",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/answer-key/nta-csir-ugc-net-december-2026-provisional-answer-key-out",
+    "tags": [
+      "AnswerKey",
+      "CSIRNET",
+      "NTA",
+      "UGCNET",
       "ExamDak"
     ]
   },

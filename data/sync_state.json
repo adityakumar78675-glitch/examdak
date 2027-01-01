@@ -1,10 +1,10 @@
 {
-  "sarkariExamLastId": 12768,
+  "sarkariExamLastId": 12770,
   "onlineUpdateLastId": 16694,
-  "nextFallbackTgMessageId": 237,
-  "lastRunAt": "2027-01-01T10:55:47.714Z",
-  "lastSyncedAt": "2027-01-01T10:55:47.714Z",
-  "totalSynced": 24,
+  "nextFallbackTgMessageId": 241,
+  "lastRunAt": "2027-01-01T13:07:39.168Z",
+  "lastSyncedAt": "2027-01-01T13:07:39.168Z",
+  "totalSynced": 34,
   "seenSourceIds": [
     "SarkariExam_info/12743",
     "SarkariExam_info/12749",
@@ -50,7 +50,16 @@
     "onlineupdatestn/16690",
     "SarkariExam_info/12768",
     "onlineupdatestn/16693",
-    "onlineupdatestn/16694"
+    "onlineupdatestn/16694",
+    "SarkariExam_info/12763",
+    "SarkariExam_info/12765",
+    "SarkariExam_info/12767",
+    "SarkariExam_info/12769",
+    "SarkariExam_info/12770",
+    "onlineupdatestn/16688",
+    "onlineupdatestn/16689",
+    "onlineupdatestn/16691",
+    "onlineupdatestn/16692"
   ],
   "seenKeys": [
     "job-form::adhikari-rajbhasha-sbi-sco",
@@ -327,6 +336,11 @@
     "exam-update::refund-sahara",
     "job-form::01/2028-airforce-indian",
     "job-form::ap-court-high",
-    "exam-update::25th-installment-kisan-pm"
+    "exam-update::25th-installment-kisan-pm",
+    "answer-key::csir-december-jrf-key-net-nta-ugc-2026",
+    "exam-update::cbt2-date-graduate-level-ntpc-rrb",
+    "exam-update::annual-calendar-railway-rrb-2027",
+    "exam-update::date-grade-skill-ssc-stenographer-test",
+    "exam-update::combined-hindi-jht-paper-ii-revised-ssc-translators"
   ]
 }
