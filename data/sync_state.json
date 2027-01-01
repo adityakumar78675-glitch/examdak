@@ -1,10 +1,10 @@
 {
-  "sarkariExamLastId": 12766,
-  "onlineUpdateLastId": 16687,
-  "nextFallbackTgMessageId": 233,
-  "lastRunAt": "2026-12-31T22:19:00.645Z",
-  "lastSyncedAt": "2026-12-31T22:19:00.645Z",
-  "totalSynced": 20,
+  "sarkariExamLastId": 12768,
+  "onlineUpdateLastId": 16694,
+  "nextFallbackTgMessageId": 237,
+  "lastRunAt": "2027-01-01T10:55:47.714Z",
+  "lastSyncedAt": "2027-01-01T10:55:47.714Z",
+  "totalSynced": 24,
   "seenSourceIds": [
     "SarkariExam_info/12743",
     "SarkariExam_info/12749",
@@ -46,7 +46,11 @@
     "onlineupdatestn/16686",
     "onlineupdatestn/16687",
     "SarkariExam_info/12764",
-    "SarkariExam_info/12766"
+    "SarkariExam_info/12766",
+    "onlineupdatestn/16690",
+    "SarkariExam_info/12768",
+    "onlineupdatestn/16693",
+    "onlineupdatestn/16694"
   ],
   "seenKeys": [
     "job-form::adhikari-rajbhasha-sbi-sco",
@@ -319,6 +323,10 @@
     "exam-update::1-bihar-electric-ev-lakh-rs-subsidy-up-vehicle",
     "admit-card::city-details-jee-main-nta-session",
     "result::bank-baroda-lbo-result",
-    "exam-update::happy-year"
+    "exam-update::happy-year",
+    "exam-update::refund-sahara",
+    "job-form::01/2028-airforce-indian",
+    "job-form::ap-court-high",
+    "exam-update::25th-installment-kisan-pm"
   ]
 }

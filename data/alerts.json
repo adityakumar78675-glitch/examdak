@@ -1,5 +1,113 @@
 [
   {
+    "id": "pm-kisan-25th-installment-2027",
+    "tgMessageId": 236,
+    "publishedAt": "2027-01-01T10:43:02.000Z",
+    "category": "Exam Updates",
+    "categorySlug": "exam-update",
+    "status": "Updated",
+    "title": "PM Kisan 25th Installment 2027",
+    "organization": "",
+    "vacancies": "",
+    "eligibility": "",
+    "posts": "",
+    "dates": [],
+    "notes": [
+      "Verify official notification details and dates on the respective government portal."
+    ],
+    "officialUrl": "",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/notifications/pm-kisan-25th-installment-2027",
+    "tags": [
+      "ExamUpdate",
+      "GovtJobs",
+      "ExamDak"
+    ]
+  },
+  {
+    "id": "ap-high-court-vacancy-2027",
+    "tgMessageId": 235,
+    "publishedAt": "2027-01-01T08:20:09.000Z",
+    "category": "Latest Jobs",
+    "categorySlug": "job-form",
+    "status": "Active",
+    "title": "AP High Court Vacancy 2027",
+    "organization": "",
+    "vacancies": "2060",
+    "eligibility": "",
+    "posts": "",
+    "dates": [],
+    "notes": [
+      "Stenographer",
+      "Junior Assistant",
+      "Typist"
+    ],
+    "officialUrl": "",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/latest-jobs/ap-high-court-vacancy-2027",
+    "tags": [
+      "LatestJob",
+      "GovtJobs",
+      "ExamDak"
+    ]
+  },
+  {
+    "id": "indian-airforce-01-2028-recruitment-2027",
+    "tgMessageId": 234,
+    "publishedAt": "2027-01-01T07:40:07.000Z",
+    "category": "Latest Jobs",
+    "categorySlug": "job-form",
+    "status": "Active",
+    "title": "Indian Airforce 01/2028 Recruitment 2027",
+    "organization": "Indian Air Force",
+    "vacancies": "",
+    "eligibility": "",
+    "posts": "Agniveer Vayu Intake | Airforce Group-Y / Medical Assistant Airmen",
+    "dates": [
+      {
+        "label": "Start Date",
+        "value": "12 January 2027"
+      },
+      {
+        "label": "Last Date",
+        "value": "01 February 2027"
+      }
+    ],
+    "notes": [
+      "Verify official notification details and dates directly on afcat.cdac.in."
+    ],
+    "officialUrl": "https://afcat.cdac.in/",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/latest-jobs/indian-airforce-01-2028-recruitment-2027",
+    "tags": [
+      "LatestJob",
+      "IndianAirForce",
+      "GovtJobs",
+      "ExamDak"
+    ]
+  },
+  {
+    "id": "sahara-refund-portal-2027",
+    "tgMessageId": 233,
+    "publishedAt": "2027-01-01T06:35:24.000Z",
+    "category": "Exam Updates",
+    "categorySlug": "exam-update",
+    "status": "Updated",
+    "title": "Sahara Refund Portal 2027",
+    "organization": "",
+    "vacancies": "",
+    "eligibility": "",
+    "posts": "",
+    "dates": [],
+    "notes": [
+      "Verify official notification details and dates on the respective government portal."
+    ],
+    "officialUrl": "",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/notifications/sahara-refund-portal-2027",
+    "tags": [
+      "ExamUpdate",
+      "GovtJobs",
+      "ExamDak"
+    ]
+  },
+  {
     "id": "happy-new-year-2027",
     "tgMessageId": 232,
     "publishedAt": "2026-12-31T18:36:15.000Z",
