@@ -1,5 +1,62 @@
 [
   {
+    "id": "up-rte-free-admission-online-form-2027",
+    "tgMessageId": 248,
+    "publishedAt": "2027-01-02T17:24:45.000Z",
+    "category": "Latest Jobs",
+    "categorySlug": "job-form",
+    "status": "Active",
+    "title": "UP RTE Free Admission Online Form 2027",
+    "organization": "",
+    "vacancies": "",
+    "eligibility": "",
+    "posts": "",
+    "dates": [
+      {
+        "label": "Start Date",
+        "value": "01 January 2027"
+      },
+      {
+        "label": "Last Date",
+        "value": "12 January 2027"
+      }
+    ],
+    "notes": [
+      "Verify official notification details and dates on the respective government portal."
+    ],
+    "officialUrl": "",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/latest-jobs/up-rte-free-admission-online-form-2027",
+    "tags": [
+      "LatestJob",
+      "GovtJobs",
+      "ExamDak"
+    ]
+  },
+  {
+    "id": "bihar-anganwadi-lady-supervisor-vacancy-2027",
+    "tgMessageId": 247,
+    "publishedAt": "2027-01-02T14:58:14.000Z",
+    "category": "Latest Jobs",
+    "categorySlug": "job-form",
+    "status": "Active",
+    "title": "Bihar Anganwadi Lady Supervisor Vacancy 2027",
+    "organization": "",
+    "vacancies": "",
+    "eligibility": "",
+    "posts": "",
+    "dates": [],
+    "notes": [
+      "Verify official notification details and dates on the respective government portal."
+    ],
+    "officialUrl": "",
+    "websiteUrl": "https://examdak-career-notice-hub.lovable.app/latest-jobs/bihar-anganwadi-lady-supervisor-vacancy-2027",
+    "tags": [
+      "LatestJob",
+      "GovtJobs",
+      "ExamDak"
+    ]
+  },
+  {
     "id": "upsssc-lower-pcs-recruitment-2027",
     "tgMessageId": 246,
     "publishedAt": "2027-01-02T12:21:57.000Z",

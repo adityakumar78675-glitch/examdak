@@ -1,10 +1,10 @@
 {
-  "sarkariExamLastId": 12779,
-  "onlineUpdateLastId": 16699,
-  "nextFallbackTgMessageId": 247,
-  "lastRunAt": "2027-01-02T13:00:11.950Z",
-  "lastSyncedAt": "2027-01-02T13:00:11.950Z",
-  "totalSynced": 40,
+  "sarkariExamLastId": 12780,
+  "onlineUpdateLastId": 16701,
+  "nextFallbackTgMessageId": 249,
+  "lastRunAt": "2027-01-02T19:43:30.171Z",
+  "lastSyncedAt": "2027-01-02T19:43:30.171Z",
+  "totalSynced": 42,
   "seenSourceIds": [
     "SarkariExam_info/12743",
     "SarkariExam_info/12749",
@@ -73,7 +73,9 @@
     "SarkariExam_info/12779",
     "onlineupdatestn/16695",
     "onlineupdatestn/16698",
-    "onlineupdatestn/16699"
+    "onlineupdatestn/16699",
+    "onlineupdatestn/16700",
+    "SarkariExam_info/12780"
   ],
   "seenKeys": [
     "job-form::adhikari-rajbhasha-sbi-sco",
@@ -371,6 +373,14 @@
     "exam-update::2nd-cm-installment-kamal-up-yojana",
     "exam-update::bihar-matric-payment-post-scholarship-status",
     "admit-card::categories-city-details-isolated-railway-rrb",
-    "job-form::lower-pcs-upsssc-2027"
+    "job-form::lower-pcs-upsssc-2027",
+    "job-form::02-667-exam/2027-lower-pcs-upsssc",
+    "admit-card::09/2026-categories-city-details-isolated-rrb",
+    "exam-update::bihar-dbt-matric-payment-scholarship-status",
+    "exam-update::000-10-2nd-cm-grant-installment-kamal-relaxation-rs-rules-up-yojana",
+    "exam-update::bihar-pds-ration-smart",
+    "exam-update::ayushman-beneficiary-jay-pm",
+    "job-form::anganwadi-bihar-lady-supervisor",
+    "job-form::admission-free-rte-up"
   ]
 }
