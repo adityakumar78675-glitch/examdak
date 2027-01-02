@@ -1,12 +1,12 @@
 # ExamDak — Har Exam Ki Sahi Jankari
 
-A fast, 100% static public alert portal hosted on GitHub Pages featuring **238 verified live alerts** across:
+A fast, 100% static public alert portal hosted on GitHub Pages featuring **241 verified live alerts** across:
 
-- **Latest Jobs** (70)
-- **Admit Cards** (44)
+- **Latest Jobs** (71)
+- **Admit Cards** (45)
 - **Results** (38)
 - **Answer Keys** (26)
-- **Exam Updates** (60)
+- **Exam Updates** (61)
 
 ## Live Site
 

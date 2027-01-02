@@ -1,10 +1,10 @@
 {
-  "sarkariExamLastId": 12773,
-  "onlineUpdateLastId": 16697,
-  "nextFallbackTgMessageId": 244,
-  "lastRunAt": "2027-01-02T07:15:34.064Z",
-  "lastSyncedAt": "2027-01-02T07:15:34.064Z",
-  "totalSynced": 37,
+  "sarkariExamLastId": 12779,
+  "onlineUpdateLastId": 16699,
+  "nextFallbackTgMessageId": 247,
+  "lastRunAt": "2027-01-02T13:00:11.950Z",
+  "lastSyncedAt": "2027-01-02T13:00:11.950Z",
+  "totalSynced": 40,
   "seenSourceIds": [
     "SarkariExam_info/12743",
     "SarkariExam_info/12749",
@@ -62,7 +62,18 @@
     "onlineupdatestn/16692",
     "onlineupdatestn/16696",
     "onlineupdatestn/16697",
-    "SarkariExam_info/12772"
+    "SarkariExam_info/12772",
+    "SarkariExam_info/12771",
+    "SarkariExam_info/12773",
+    "SarkariExam_info/12774",
+    "SarkariExam_info/12775",
+    "SarkariExam_info/12776",
+    "SarkariExam_info/12777",
+    "SarkariExam_info/12778",
+    "SarkariExam_info/12779",
+    "onlineupdatestn/16695",
+    "onlineupdatestn/16698",
+    "onlineupdatestn/16699"
   ],
   "seenKeys": [
     "job-form::adhikari-rajbhasha-sbi-sco",
@@ -357,6 +368,9 @@
     "answer-key::answer-csir-december-key-net-nta-provisional-ugc",
     "exam-update::ayushman",
     "exam-update::bihar-ration",
-    "exam-update::2nd-cm-installment-kamal-up-yojana"
+    "exam-update::2nd-cm-installment-kamal-up-yojana",
+    "exam-update::bihar-matric-payment-post-scholarship-status",
+    "admit-card::categories-city-details-isolated-railway-rrb",
+    "job-form::lower-pcs-upsssc-2027"
   ]
 }
